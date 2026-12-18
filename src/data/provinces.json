@@ -1,0 +1,2966 @@
+[
+  {
+    "id": "aceh",
+    "name": "Aceh",
+    "capital": "Banda Aceh",
+    "regionId": "sumatra",
+    "mapPinPosition": [
+      -7.721,
+      0.15,
+      -2.862
+    ],
+    "litePinPosition": [
+      46.4,
+      41.1
+    ],
+    "showcase3D": {
+      "modelType": "rumah-aceh",
+      "accentColor": "#E3B23C",
+      "roofColor": "#5E4332",
+      "modelUrl": "/assets/3d/provinces/rumoh-aceh.glb",
+      "defaultScale": 1.1,
+      "ambientAudioUrl": "/assets/audio/instruments/rapai.mp3",
+      "hotspots": [
+        {
+          "id": "tulak-angin",
+          "position": [
+            0,
+            1.55,
+            0.55
+          ],
+          "litePosition": [
+            50,
+            26
+          ],
+          "title": "Segitiga Tulak Angin",
+          "fact": "Kisi-kisi ukiran kayu di ujung atap agar udara sejuk mengalir ke dalam rumah."
+        },
+        {
+          "id": "tiang-tameh",
+          "position": [
+            -0.55,
+            0.4,
+            0.45
+          ],
+          "litePosition": [
+            34,
+            68
+          ],
+          "title": "Tiang Kayu Tameh",
+          "fact": "Rumoh Aceh dibangun di atas 16–24 tiang kayu bulat tahan banjir dan gempa."
+        },
+        {
+          "id": "tangga-depan",
+          "position": [
+            0,
+            0.45,
+            0.72
+          ],
+          "litePosition": [
+            52,
+            74
+          ],
+          "title": "Tangga Berjumlah Ganjil",
+          "fact": "Anak tangga selalu berjumlah ganjil dan pintu dibuat rendah agar tamu menunduk hormat."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Terletak di ujung paling barat Pulau Sumatra dan dijuluki Serambi Mekkah, Aceh berhadapan langsung dengan Samudra Hindia dan Selat Malaka.",
+      "traditionalHouse": "Rumoh Aceh (Krong Bade)",
+      "traditionalClothing": "Ulee Balang",
+      "regionalLanguage": "Bahasa Aceh, Gayo, Alas",
+      "traditionalDance": "Tari Saman, Tari Seudati",
+      "musicalInstrument": "Rapai, Serune Kalee",
+      "traditionalFood": "Mie Aceh, Kuah Pliek U",
+      "localWisdom": "Tradisi Peusijuek sebagai ungkapan syukur serta semangat Meuseuraya (gotong royong).",
+      "didYouKnow": "Tari Saman dari Suku Gayo dimainkan tanpa alat musik—seluruh irama berasal dari nyanyian syair dan tepukan tangan penari yang sangat cepat!"
+    }
+  },
+  {
+    "id": "sumatera-utara",
+    "name": "Sumatera Utara",
+    "capital": "Medan",
+    "regionId": "sumatra",
+    "mapPinPosition": [
+      -6.58,
+      0.15,
+      -2.165
+    ],
+    "litePinPosition": [
+      113.4,
+      84.7
+    ],
+    "showcase3D": {
+      "modelType": "rumah-bolon",
+      "accentColor": "#C86446",
+      "roofColor": "#4A3525",
+      "modelUrl": "/assets/3d/provinces/rumah-bolon.glb",
+      "defaultScale": 1.1,
+      "ambientAudioUrl": "/assets/audio/instruments/gondang.mp3",
+      "hotspots": [
+        {
+          "id": "atap-pelana",
+          "position": [
+            0,
+            1.5,
+            0
+          ],
+          "litePosition": [
+            50,
+            24
+          ],
+          "title": "Atap Melengkung Pelana",
+          "fact": "Ujung atap depan menjulang lebih tinggi, melambangkan penghormatan kepada tamu."
+        },
+        {
+          "id": "ukiran-gorga",
+          "position": [
+            0,
+            0.9,
+            0.6
+          ],
+          "litePosition": [
+            50,
+            50
+          ],
+          "title": "Ukiran Gorga Batak",
+          "fact": "Dinding berhias tiga warna suci: merah, putih, dan hitam sebagai penolak bala."
+        },
+        {
+          "id": "kolong-bolon",
+          "position": [
+            0.5,
+            0.35,
+            0.4
+          ],
+          "litePosition": [
+            62,
+            74
+          ],
+          "title": "Panggung Kayu Ulin",
+          "fact": "Lantai tinggi menjaga keluarga tetap aman dari kelembapan tanah dan satwa liar."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Sumatera Utara memiliki Danau Toba sebagai danau vulkanik terbesar di dunia serta keragaman budaya Batak, Melayu, dan Nias.",
+      "traditionalHouse": "Rumah Bolon (Jabu Bolon)",
+      "traditionalClothing": "Kain Ulos",
+      "regionalLanguage": "Bahasa Batak Toba, Karo, Mandailing, Nias",
+      "traditionalDance": "Tari Tor-Tor",
+      "musicalInstrument": "Gondang Sabangunan, Hasapi",
+      "traditionalFood": "Bika Ambon, Arsik Ikan Mas",
+      "localWisdom": "Falsafah Dalihan Na Tolu yang mengajarkan saling menghormati antar keluarga.",
+      "didYouKnow": "Kain tenun Ulos tidak sekadar pakaian, melainkan simbol kehangatan doa yang diberikan orang tua kepada anak-anaknya!"
+    }
+  },
+  {
+    "id": "sumatera-barat",
+    "name": "Sumatera Barat",
+    "capital": "Padang",
+    "regionId": "sumatra",
+    "mapPinPosition": [
+      -6.009,
+      0.15,
+      -0.551
+    ],
+    "litePinPosition": [
+      147,
+      185.6
+    ],
+    "showcase3D": {
+      "modelType": "rumah-gadang",
+      "accentColor": "#E3B23C",
+      "roofColor": "#3C2D23",
+      "modelUrl": "/assets/3d/provinces/rumah-gadang.glb",
+      "defaultScale": 1.15,
+      "ambientAudioUrl": "/assets/audio/instruments/saluang.mp3",
+      "hotspots": [
+        {
+          "id": "atap-gonjong",
+          "position": [
+            0,
+            1.55,
+            0.1
+          ],
+          "litePosition": [
+            50,
+            20
+          ],
+          "title": "Atap Gonjong",
+          "fact": "Bentuknya melengkung runcing seperti tanduk kerbau, melambangkan kemenangan dan hubungan dengan Tuhan."
+        },
+        {
+          "id": "dinding-ukir",
+          "position": [
+            0,
+            0.85,
+            0.56
+          ],
+          "litePosition": [
+            50,
+            52
+          ],
+          "title": "Ukiran Dinding Minang",
+          "fact": "Motif tumbuhan dan pola alam melambangkan petuah 'Alam Takambang Jadi Guru'."
+        },
+        {
+          "id": "pasak-kayu",
+          "position": [
+            -0.55,
+            0.35,
+            0.4
+          ],
+          "litePosition": [
+            35,
+            74
+          ],
+          "title": "Konstruksi Pasak Kayu",
+          "fact": "Tiang-tiangnya dirangkai tanpa paku besi dan berdiri di atas batu sandi agar tahan gempa."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Terletak di pesisir barat Pulau Sumatra dengan bentang alam pegunungan Bukit Barisan, danau indah, dan ngarai yang subur.",
+      "traditionalHouse": "Rumah Gadang",
+      "traditionalClothing": "Bundo Kanduang & Penghulu",
+      "regionalLanguage": "Bahasa Minangkabau",
+      "traditionalDance": "Tari Piring, Tari Pasambahan",
+      "musicalInstrument": "Saluang, Talempong",
+      "traditionalFood": "Rendang, Sate Padang",
+      "localWisdom": "Sistem kekerabatan matrilineal dan filosofi Adat Basandi Syarak.",
+      "didYouKnow": "Struktur Rumah Gadang menggunakan pasak kayu tanpa paku besi sehingga lentur dan tahan gempa bumi!"
+    }
+  },
+  {
+    "id": "riau",
+    "name": "Riau",
+    "capital": "Pekanbaru",
+    "regionId": "sumatra",
+    "mapPinPosition": [
+      -5.634,
+      0.15,
+      -1.07
+    ],
+    "litePinPosition": [
+      169,
+      153.1
+    ],
+    "showcase3D": {
+      "modelType": "rumah-limas",
+      "accentColor": "#E3B23C",
+      "roofColor": "#7A5238",
+      "modelUrl": "/assets/3d/provinces/selaso-jatuh-kembar.glb",
+      "defaultScale": 1.05,
+      "ambientAudioUrl": "/assets/audio/instruments/gambus.mp3",
+      "hotspots": [
+        {
+          "id": "selembayung",
+          "position": [
+            0,
+            1.5,
+            0.3
+          ],
+          "litePosition": [
+            50,
+            22
+          ],
+          "title": "Hiasan Selembayung",
+          "fact": "Ukiran kayu bersilang di puncak atap sebagai simbol pelindung dan ketakwaan."
+        },
+        {
+          "id": "selaso-bertingkat",
+          "position": [
+            0,
+            0.72,
+            0.6
+          ],
+          "litePosition": [
+            50,
+            56
+          ],
+          "title": "Selaso Jatuh Kembar",
+          "fact": "Beranda panggung yang lebih rendah dari ruang tengah sebagai tempat musyawarah warga."
+        },
+        {
+          "id": "tiang-kayu-meranti",
+          "position": [
+            -0.5,
+            0.35,
+            0.45
+          ],
+          "litePosition": [
+            36,
+            76
+          ],
+          "title": "Tiang Kayu Meranti",
+          "fact": "Dibangun tinggi agar aman dari luapan sungai besar seperti Siak dan Kampar."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Provinsi di pesisir timur Sumatra yang dialiri empat sungai besar dan menjadi pusat budaya Melayu yang kaya pantun dan gurindam.",
+      "traditionalHouse": "Selaso Jatuh Kembar",
+      "traditionalClothing": "Teluk Belanga & Kebaya Labuh",
+      "regionalLanguage": "Bahasa Melayu Riau",
+      "traditionalDance": "Tari Zapin",
+      "musicalInstrument": "Gambus, Kompang",
+      "traditionalFood": "Gulai Ikan Patin, Bolu Kemojo",
+      "localWisdom": "Tradisi berpantun dan Tununjuk Ajar Melayu yang mengajarkan budi pekerti luhur.",
+      "didYouKnow": "Bahasa Indonesia yang kita pakai sehari-hari berasal dari akar Bahasa Melayu Riau yang diperkaya dari berbagai daerah!"
+    }
+  },
+  {
+    "id": "kepulauan-riau",
+    "name": "Kepulauan Riau",
+    "capital": "Tanjungpinang",
+    "regionId": "sumatra",
+    "mapPinPosition": [
+      -4.613,
+      0.15,
+      -1.216
+    ],
+    "litePinPosition": [
+      229,
+      144
+    ],
+    "showcase3D": {
+      "modelType": "rumah-limas",
+      "accentColor": "#5C8299",
+      "roofColor": "#C86446",
+      "modelUrl": "/assets/3d/provinces/belah-bubung.glb",
+      "defaultScale": 1,
+      "ambientAudioUrl": "/assets/audio/instruments/gambus.mp3",
+      "hotspots": [
+        {
+          "id": "atap-belah-bubung",
+          "position": [
+            0,
+            1.45,
+            0.1
+          ],
+          "litePosition": [
+            50,
+            24
+          ],
+          "title": "Atap Belah Bubung",
+          "fact": "Berbentuk pelana terbelah yang memudahkan air hujan mengalir deras di wilayah kepulauan."
+        },
+        {
+          "id": "pelantar-laut",
+          "position": [
+            0,
+            0.55,
+            0.65
+          ],
+          "litePosition": [
+            50,
+            62
+          ],
+          "title": "Pelantar Pesisir",
+          "fact": "Banyak berdiri di tepi pantai sehingga angin laut memberi kesejukan alami."
+        },
+        {
+          "id": "ukiran-lebah-bergantung",
+          "position": [
+            0.45,
+            0.9,
+            0.45
+          ],
+          "litePosition": [
+            62,
+            46
+          ],
+          "title": "Ukiran Lebah Bergantung",
+          "fact": "Ornamen di bawah cucuran atap yang melambangkan kerukunan dan manisnya persaudaraan."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Provinsi bahari dengan ribuan pulau di jalur pelayaran internasional, terkenal dengan Pulau Penyengat dan Gurindam Dua Belas.",
+      "traditionalHouse": "Rumah Belah Bubung",
+      "traditionalClothing": "Baju Kurung Cekak Musang",
+      "regionalLanguage": "Bahasa Melayu Kepulauan Riau",
+      "traditionalDance": "Tari Melemang, Joget Dangkong",
+      "musicalInstrument": "Gendang Panjang, Gong",
+      "traditionalFood": "Otak-otak, Gonggong Rebus",
+      "localWisdom": "Pelestarian sastra Gurindam Dua Belas karya Raja Ali Haji yang mengajarkan kejujuran.",
+      "didYouKnow": "Masjid Raya Sultan Riau di Pulau Penyengat dibangun menggunakan campuran putih telur sebagai perekat dindingnya!"
+    }
+  },
+  {
+    "id": "jambi",
+    "name": "Jambi",
+    "capital": "Jambi",
+    "regionId": "sumatra",
+    "mapPinPosition": [
+      -4.899,
+      0.15,
+      -0.316
+    ],
+    "litePinPosition": [
+      212.2,
+      200.2
+    ],
+    "showcase3D": {
+      "modelType": "rumah-limas",
+      "accentColor": "#E3B23C",
+      "roofColor": "#6B4C35",
+      "modelUrl": "/assets/3d/provinces/kajang-leko.glb",
+      "defaultScale": 1.05,
+      "ambientAudioUrl": "/assets/audio/instruments/kelintang.mp3",
+      "hotspots": [
+        {
+          "id": "atap-lipat-kajang",
+          "position": [
+            0,
+            1.48,
+            0
+          ],
+          "litePosition": [
+            50,
+            24
+          ],
+          "title": "Atap Lipat Kajang",
+          "fact": "Bentuknya menyerupai perahu yang menggambarkan eratnya kehidupan warga di Sungai Batanghari."
+        },
+        {
+          "id": "ruang-masinding",
+          "position": [
+            0,
+            0.78,
+            0.55
+          ],
+          "litePosition": [
+            50,
+            54
+          ],
+          "title": "Ruang Musyawarah",
+          "fact": "Lantai ruang utama terbuat dari belahan kayu bulian yang kokoh dan tahan rayap."
+        },
+        {
+          "id": "ukiran-flora",
+          "position": [
+            -0.45,
+            0.75,
+            0.45
+          ],
+          "litePosition": [
+            38,
+            56
+          ],
+          "title": "Ukiran Bungo Tanjung",
+          "fact": "Hiasan dinding terinspirasi bunga tanjung yang harum sebagai lambang ramah tamah."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Jambi dialiri Sungai Batanghari—sungai terpanjang di Sumatra—serta memiliki kawasan Candi Muaro Jambi yang bersejarah.",
+      "traditionalHouse": "Rumah Panggung Kajang Leko",
+      "traditionalClothing": "Baju Kurung Tanggung",
+      "regionalLanguage": "Bahasa Melayu Jambi, Kerinci",
+      "traditionalDance": "Tari Sekapur Sirih",
+      "musicalInstrument": "Kelintang Kayu, Serangko",
+      "traditionalFood": "Tempoyak Ikan Patin, Gulai Tepek Ikan",
+      "localWisdom": "Tradisi Lubuk Larangan: warga bersama-sama menjaga ikan di bagian sungai tertentu agar tidak punah.",
+      "didYouKnow": "Kompleks Candi Muaro Jambi di tepi Sungai Batanghari adalah kawasan percandian bata terluas di Asia Tenggara!"
+    }
+  },
+  {
+    "id": "bengkulu",
+    "name": "Bengkulu",
+    "capital": "Bengkulu",
+    "regionId": "sumatra",
+    "mapPinPosition": [
+      -5.355,
+      0.15,
+      0.462
+    ],
+    "litePinPosition": [
+      185.4,
+      248.9
+    ],
+    "showcase3D": {
+      "modelType": "rumah-limas",
+      "accentColor": "#C86446",
+      "roofColor": "#573E2E",
+      "modelUrl": "/assets/3d/provinces/bubungan-lima.glb",
+      "defaultScale": 1.05,
+      "ambientAudioUrl": "/assets/audio/instruments/dol.mp3",
+      "hotspots": [
+        {
+          "id": "bubungan-lima",
+          "position": [
+            0,
+            1.5,
+            0
+          ],
+          "litePosition": [
+            50,
+            22
+          ],
+          "title": "Lima Puncak Bubungan",
+          "fact": "Bentuk atap berundak yang anggun serta tahan terpaan angin laut Samudra Hindia."
+        },
+        {
+          "id": "beranda-depan",
+          "position": [
+            0,
+            0.72,
+            0.62
+          ],
+          "litePosition": [
+            50,
+            58
+          ],
+          "title": "Beranda Ramah Tamu",
+          "fact": "Dipakai untuk menyambut tamu dalam upacara adat dan beristirahat di sore hari."
+        },
+        {
+          "id": "kolong-tinggi",
+          "position": [
+            0.48,
+            0.35,
+            0.45
+          ],
+          "litePosition": [
+            62,
+            74
+          ],
+          "title": "Tiang Kayu Medang",
+          "fact": "Kolong rumah dimanfaatkan untuk menyimpan hasil panen dan alat bertani."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Menghadap langsung ke Samudra Hindia, Bengkulu adalah tanah kelahiran Ibu Fatmawati penjahit Bendera Pusaka dan habitat bunga Rafflesia arnoldii.",
+      "traditionalHouse": "Rumah Bubungan Lima",
+      "traditionalClothing": "Baju Kurung & Kain Besurek",
+      "regionalLanguage": "Bahasa Rejang, Melayu Bengkulu",
+      "traditionalDance": "Tari Andun, Tari Kejei",
+      "musicalInstrument": "Dol (Gendang Besar)",
+      "traditionalFood": "Pendap, Bagar Hiu",
+      "localWisdom": "Tradisi Tabot yang mempererat kebersamaan warga setiap awal tahun Hijriah.",
+      "didYouKnow": "Kain batik Besurek khas Bengkulu memadukan motif bunga Rafflesia dengan goresan kaligrafi yang indah!"
+    }
+  },
+  {
+    "id": "sumatera-selatan",
+    "name": "Sumatera Selatan",
+    "capital": "Palembang",
+    "regionId": "sumatra",
+    "mapPinPosition": [
+      -4.507,
+      0.15,
+      0.174
+    ],
+    "litePinPosition": [
+      235.2,
+      230.9
+    ],
+    "showcase3D": {
+      "modelType": "rumah-limas",
+      "accentColor": "#E3B23C",
+      "roofColor": "#C86446",
+      "modelUrl": "/assets/3d/provinces/rumah-limas.glb",
+      "defaultScale": 1.15,
+      "ambientAudioUrl": "/assets/audio/instruments/gambus.mp3",
+      "hotspots": [
+        {
+          "id": "simbar-atap",
+          "position": [
+            0,
+            1.55,
+            0.1
+          ],
+          "litePosition": [
+            50,
+            20
+          ],
+          "title": "Hiasan Tanduk Simbar",
+          "fact": "Ornamen bunga melati di bubungan atap sebagai simbol kesejukan dan kehormatan."
+        },
+        {
+          "id": "lantai-kekijing",
+          "position": [
+            0,
+            0.72,
+            0.58
+          ],
+          "litePosition": [
+            50,
+            56
+          ],
+          "title": "Lantai Bertingkat Kekijing",
+          "fact": "Memiliki 5 tingkatan lantai untuk mengatur tata krama tempat duduk saat musyawarah."
+        },
+        {
+          "id": "kayu-unglen",
+          "position": [
+            -0.5,
+            0.35,
+            0.45
+          ],
+          "litePosition": [
+            36,
+            75
+          ],
+          "title": "Tiang Kayu Unglen",
+          "fact": "Kayu yang makin keras dan awet jika terkena air pasang Sungai Musi."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Dahulu menjadi pusat Kerajaan Maritim Sriwijaya, Sumatera Selatan dikenal dengan Sungai Musi, Jembatan Ampera, dan kain tenun Songket berkilau emas.",
+      "traditionalHouse": "Rumah Limas",
+      "traditionalClothing": "Aesan Gede & Aesan Paksangko",
+      "regionalLanguage": "Bahasa Melayu Palembang, Komering",
+      "traditionalDance": "Tari Gending Sriwijaya",
+      "musicalInstrument": "Akordeon, Gendang Melayu",
+      "traditionalFood": "Pempek, Tekwan, Pindang Patin",
+      "localWisdom": "Semboyan Batanghari Sembilan yang mengajarkan kerukunan di antara banyak aliran sungai.",
+      "didYouKnow": "Gambar Rumah Limas Palembang pernah diabadikan pada uang kertas pecahan Rp10.000 Indonesia!"
+    }
+  },
+  {
+    "id": "bangka-belitung",
+    "name": "Kepulauan Bangka Belitung",
+    "capital": "Pangkalpinang",
+    "regionId": "sumatra",
+    "mapPinPosition": [
+      -4.048,
+      0.15,
+      -0.132
+    ],
+    "litePinPosition": [
+      262.2,
+      211.8
+    ],
+    "showcase3D": {
+      "modelType": "rumah-limas",
+      "accentColor": "#5C8299",
+      "roofColor": "#9C5B3F",
+      "modelUrl": "/assets/3d/provinces/rumah-rakit.glb",
+      "defaultScale": 1,
+      "ambientAudioUrl": "/assets/audio/instruments/dambus.mp3",
+      "hotspots": [
+        {
+          "id": "atap-limas-panggung",
+          "position": [
+            0,
+            1.45,
+            0
+          ],
+          "litePosition": [
+            50,
+            24
+          ],
+          "title": "Atap Limas Melayu",
+          "fact": "Dirancang lebar dengan ventilasi silang agar rumah tetap sejuk di iklim pesisir."
+        },
+        {
+          "id": "serambi-terbuka",
+          "position": [
+            0,
+            0.72,
+            0.6
+          ],
+          "litePosition": [
+            50,
+            56
+          ],
+          "title": "Serambi Terbuka",
+          "fact": "Tempat menjamu tamu dengan tradisi Nganggung (makan bersama dari dulang)."
+        },
+        {
+          "id": "tiang-batu",
+          "position": [
+            -0.45,
+            0.35,
+            0.45
+          ],
+          "litePosition": [
+            38,
+            74
+          ],
+          "title": "Umpak Granit",
+          "fact": "Menggunakan batu granit khas Belitung sebagai landasan tiang kayu rumah."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Terdiri dari Pulau Bangka dan Pulau Belitung yang terkenal dengan batu granit raksasa di tepi pantai dan perkebunan lada putih.",
+      "traditionalHouse": "Rumah Panggung Limas & Rumah Rakit",
+      "traditionalClothing": "Baju Seting & Kain Cual",
+      "regionalLanguage": "Bahasa Melayu Bangka, Belitung",
+      "traditionalDance": "Tari Campak",
+      "musicalInstrument": "Dambus, Rebana",
+      "traditionalFood": "Lempah Kuning, Mie Bangka",
+      "localWisdom": "Tradisi Nganggung: setiap keluarga membawa tudung saji berisi makanan untuk dimakan bersama di balai desa.",
+      "didYouKnow": "Kain Cual khas Bangka Belitung ditenun dari benang sutra dan benang emas yang motifnya dilestarikan turun-temurun!"
+    }
+  },
+  {
+    "id": "lampung",
+    "name": "Lampung",
+    "capital": "Bandar Lampung",
+    "regionId": "sumatra",
+    "mapPinPosition": [
+      -4.337,
+      0.15,
+      1.042
+    ],
+    "litePinPosition": [
+      245.2,
+      285.1
+    ],
+    "showcase3D": {
+      "modelType": "rumah-limas",
+      "accentColor": "#E3B23C",
+      "roofColor": "#7B4B34",
+      "modelUrl": "/assets/3d/provinces/nuwo-sesat.glb",
+      "defaultScale": 1.08,
+      "ambientAudioUrl": "/assets/audio/instruments/gamolan.mp3",
+      "hotspots": [
+        {
+          "id": "payung-puncak",
+          "position": [
+            0,
+            1.52,
+            0
+          ],
+          "litePosition": [
+            50,
+            22
+          ],
+          "title": "Hiasan Payung Agung",
+          "fact": "Puncak atap Nuwo Sesat berhias payung simbol kepemimpinan adat yang melindungi rakyat."
+        },
+        {
+          "id": "anjungan-sesat",
+          "position": [
+            0,
+            0.75,
+            0.58
+          ],
+          "litePosition": [
+            50,
+            56
+          ],
+          "title": "Balai Musyawarah Sesat",
+          "fact": "Ruang pertemuan besar bagi para pemuka adat (penyimbang) untuk berdiskusi."
+        },
+        {
+          "id": "kayu-ulin-lampung",
+          "position": [
+            0.45,
+            0.35,
+            0.45
+          ],
+          "litePosition": [
+            62,
+            74
+          ],
+          "title": "Panggung Kayu Tinggi",
+          "fact": "Bagian bawah digunakan untuk menyimpan alat musik Gamolan Pekhing dari bambu."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Gerbang selatan Pulau Sumatra yang berbatasan dengan Selat Sunda, terkenal dengan Taman Nasional Way Kambas dan tapis emasnya.",
+      "traditionalHouse": "Nuwo Sesat",
+      "traditionalClothing": "Tulang Bawang & Kain Tapis",
+      "regionalLanguage": "Bahasa Lampung",
+      "traditionalDance": "Tari Sigeh Pengunten",
+      "musicalInstrument": "Gamolan Pekhing, Talo Balak",
+      "traditionalFood": "Seruit, Tempoyak, Keripik Pisang",
+      "localWisdom": "Prinsip hidup Piil Pesenggiri yang menanamkan harga diri, ramah tamah (Nengah Nyappur), dan suka menolong.",
+      "didYouKnow": "Kain Tapis Lampung disulam menggunakan benang emas dengan motif kapal dan burung sebagai simbol perjalanan hidup!"
+    }
+  },
+  {
+    "id": "banten",
+    "name": "Banten",
+    "capital": "Serang",
+    "regionId": "jawa",
+    "mapPinPosition": [
+      -4.034,
+      0.15,
+      1.287
+    ],
+    "litePinPosition": [
+      263,
+      300.4
+    ],
+    "showcase3D": {
+      "modelType": "rumah-kebaya",
+      "accentColor": "#7A9A7E",
+      "roofColor": "#9E513A",
+      "modelUrl": "/assets/3d/provinces/sulah-nyanda.glb",
+      "defaultScale": 1.05,
+      "ambientAudioUrl": "/assets/audio/instruments/angklung-buhun.mp3",
+      "hotspots": [
+        {
+          "id": "atap-sulah-nyanda",
+          "position": [
+            0,
+            1.35,
+            0
+          ],
+          "litePosition": [
+            50,
+            26
+          ],
+          "title": "Atap Sulah Nyanda",
+          "fact": "Terbuat dari anyaman daun kiray atau ijuk yang sejuk dan ramah lingkungan."
+        },
+        {
+          "id": "teras-sosoro",
+          "position": [
+            0,
+            0.65,
+            0.62
+          ],
+          "litePosition": [
+            50,
+            58
+          ],
+          "title": "Teras Sosoro",
+          "fact": "Ruang depan terbuka tempat menerima tamu sebelum masuk ke ruang keluarga."
+        },
+        {
+          "id": "anyaman-bilik",
+          "position": [
+            -0.45,
+            0.72,
+            0.45
+          ],
+          "litePosition": [
+            36,
+            54
+          ],
+          "title": "Dinding Bilik Bambu",
+          "fact": "Anyaman bambu rapat tanpa paku yang membiarkan udara segar berembus."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Terletak di ujung barat Pulau Jawa, Banten menyimpan sejarah Kesultanan Banten, Taman Nasional Ujung Kulon, dan kearifan masyarakat adat Baduy.",
+      "traditionalHouse": "Rumah Sulah Nyanda",
+      "traditionalClothing": "Baju Pangsi & Kebaya Banten",
+      "regionalLanguage": "Bahasa Sunda Banten, Jawa Banten",
+      "traditionalDance": "Tari Rampak Bedug",
+      "musicalInstrument": "Angklung Buhun, Bedug",
+      "traditionalFood": "Sate Bandeng, Rabeg",
+      "localWisdom": "Pelestarian hutan larangan di Kanekes (Baduy) demi menjaga sumber air bersih bagi seluruh wilayah.",
+      "didYouKnow": "Sate Bandeng khas Banten dibuat tanpa duri dengan cara mengeluarkan daging ikan, membumbuinya, lalu memasukkannya kembali ke kulit ikan!"
+    }
+  },
+  {
+    "id": "dki-jakarta",
+    "name": "DKI Jakarta",
+    "capital": "Jakarta",
+    "regionId": "jawa",
+    "mapPinPosition": [
+      -3.796,
+      0.15,
+      1.316
+    ],
+    "litePinPosition": [
+      277,
+      302.2
+    ],
+    "showcase3D": {
+      "modelType": "rumah-kebaya",
+      "accentColor": "#E3B23C",
+      "roofColor": "#C86446",
+      "modelUrl": "/assets/3d/provinces/rumah-kebaya.glb",
+      "defaultScale": 1.1,
+      "ambientAudioUrl": "/assets/audio/instruments/gambang-kromong.mp3",
+      "hotspots": [
+        {
+          "id": "gigi-balang",
+          "position": [
+            0,
+            1.15,
+            0.65
+          ],
+          "litePosition": [
+            50,
+            34
+          ],
+          "title": "Ornamen Gigi Balang",
+          "fact": "Ukiran kayu segitiga di tepi atap yang melambangkan kejujuran, kegigihan, dan keberanian."
+        },
+        {
+          "id": "teras-paseban",
+          "position": [
+            0,
+            0.58,
+            0.68
+          ],
+          "litePosition": [
+            50,
+            62
+          ],
+          "title": "Teras Luas Paseban",
+          "fact": "Halaman depan yang lapang dengan pagar kayu langkan untuk bersantai dan menyambut tetangga."
+        },
+        {
+          "id": "sumur-dan-tanaman",
+          "position": [
+            0.55,
+            0.45,
+            0.45
+          ],
+          "litePosition": [
+            66,
+            68
+          ],
+          "title": "Jendela Kisi Betawi",
+          "fact": "Jendela kayu besar membiarkan cahaya matahari pagi masuk dengan nyaman."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Ibu kota sekaligus kota pelabuhan bersejarah yang mempertemukan budaya Betawi dengan beragam budaya Nusantara lainnya.",
+      "traditionalHouse": "Rumah Kebaya",
+      "traditionalClothing": "Baju Sadariah & Kebaya Encim",
+      "regionalLanguage": "Bahasa Betawi",
+      "traditionalDance": "Tari Topeng Betawi, Ondel-ondel",
+      "musicalInstrument": "Gambang Kromong, Tanjidor",
+      "traditionalFood": "Kerak Telor, Soto Betawi",
+      "localWisdom": "Sikap terbuka dan jenaka masyarakat Betawi dalam menyambut pendatang dari berbagai suku.",
+      "didYouKnow": "Disebut Rumah Kebaya karena bentuk atapnya jika dilihat dari samping tampak seperti lipatan baju kebaya yang terlipat rapi!"
+    }
+  },
+  {
+    "id": "jawa-barat",
+    "name": "Jawa Barat",
+    "capital": "Bandung",
+    "regionId": "jawa",
+    "mapPinPosition": [
+      -3.537,
+      0.15,
+      1.568
+    ],
+    "litePinPosition": [
+      292.2,
+      318
+    ],
+    "showcase3D": {
+      "modelType": "rumah-kebaya",
+      "accentColor": "#7A9A7E",
+      "roofColor": "#634634",
+      "modelUrl": "/assets/3d/provinces/jolopong.glb",
+      "defaultScale": 1.08,
+      "ambientAudioUrl": "/assets/audio/instruments/angklung.mp3",
+      "hotspots": [
+        {
+          "id": "atap-jolopong",
+          "position": [
+            0,
+            1.35,
+            0
+          ],
+          "litePosition": [
+            50,
+            26
+          ],
+          "title": "Atap Pelana Jolopong",
+          "fact": "Bentuk atap sederhana simetris yang melambangkan kesederhanaan masyarakat Sunda."
+        },
+        {
+          "id": "teras-ampig",
+          "position": [
+            0,
+            0.62,
+            0.64
+          ],
+          "litePosition": [
+            50,
+            60
+          ],
+          "title": "Serambi Tepas",
+          "fact": "Teras beralas kayu atau bambu untuk berdialog akrab dengan tamu."
+        },
+        {
+          "id": "umpak-batu",
+          "position": [
+            -0.5,
+            0.3,
+            0.5
+          ],
+          "litePosition": [
+            36,
+            76
+          ],
+          "title": "Fondasi Batu Umpak",
+          "fact": "Tiang berdiri di atas batu alam tanpa ditanam agar kayu tidak cepat lapuk."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Tanah Pasundan yang dikelilingi pegunungan sejuk dan perkebunan teh, terkenal dengan seni musik bambu yang mendunia.",
+      "traditionalHouse": "Rumah Adat Jolopong (Imah Julang Ngapak)",
+      "traditionalClothing": "Kebaya Sunda & Baju Pangsi",
+      "regionalLanguage": "Bahasa Sunda",
+      "traditionalDance": "Tari Jaipong, Tari Merak",
+      "musicalInstrument": "Angklung, Kecapi Suling",
+      "traditionalFood": "Nasi Timbel, Peuyeum, Batagor",
+      "localWisdom": "Filosofi Silih Asah, Silih Asih, Silih Asuh (saling mendidik, menyayangi, dan menjaga).",
+      "didYouKnow": "Satu nada pada Angklung hanya berbunyi satu not saja, sehingga dibutuhkan kerja sama tim untuk memainkan sebuah lagu!"
+    }
+  },
+  {
+    "id": "jawa-tengah",
+    "name": "Jawa Tengah",
+    "capital": "Semarang",
+    "regionId": "jawa",
+    "mapPinPosition": [
+      -2.58,
+      0.15,
+      1.6
+    ],
+    "litePinPosition": [
+      348.4,
+      320
+    ],
+    "showcase3D": {
+      "modelType": "rumah-joglo",
+      "accentColor": "#E3B23C",
+      "roofColor": "#9C523B",
+      "modelUrl": "/assets/3d/provinces/joglo-jateng.glb",
+      "defaultScale": 1.1,
+      "ambientAudioUrl": "/assets/audio/instruments/gamelan.mp3",
+      "hotspots": [
+        {
+          "id": "atap-brunjung",
+          "position": [
+            0,
+            1.55,
+            0
+          ],
+          "litePosition": [
+            50,
+            22
+          ],
+          "title": "Atap Brunjung Joglo",
+          "fact": "Puncak atap genteng tanah liat yang menjulang megah di atas ruang utama."
+        },
+        {
+          "id": "pendopo-terbuka",
+          "position": [
+            0,
+            0.6,
+            0.65
+          ],
+          "litePosition": [
+            50,
+            60
+          ],
+          "title": "Pendopo Terbuka",
+          "fact": "Ruang depan tanpa dinding sebagai tanda bahwa tuan rumah selalu terbuka menyambut tamu."
+        },
+        {
+          "id": "gebyok-ukir",
+          "position": [
+            0,
+            0.78,
+            0.15
+          ],
+          "litePosition": [
+            50,
+            48
+          ],
+          "title": "Dinding Ukir Gebyok",
+          "fact": "Sekat kayu jati berukir indah pemisah ruang pendopo dengan ruang dalam (dalem)."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Jawa Tengah adalah jantung warisan seni ukir Jepara, batik Pekalongan dan Solo, Candi Borobudur, serta tradisi wayang kulit.",
+      "traditionalHouse": "Rumah Joglo",
+      "traditionalClothing": "Beskap, Kebaya Jawa & Batik",
+      "regionalLanguage": "Bahasa Jawa",
+      "traditionalDance": "Tari Gambyong, Tari Serimpi",
+      "musicalInstrument": "Gamelan Jawa (Saron, Bonang, Kendang)",
+      "traditionalFood": "Lumpia Semarang, Garang Asem",
+      "localWisdom": "Tradisi Sambatan: tetangga saling membantu membangun atau memperbaiki rumah secara sukarela.",
+      "didYouKnow": "Candi Borobudur di Magelang tersusun dari sekitar dua juta balok batu vulkanik tanpa menggunakan semen sedikit pun!"
+    }
+  },
+  {
+    "id": "di-yogyakarta",
+    "name": "DI Yogyakarta",
+    "capital": "Yogyakarta",
+    "regionId": "jawa",
+    "mapPinPosition": [
+      -2.601,
+      0.15,
+      1.884
+    ],
+    "litePinPosition": [
+      347.2,
+      337.8
+    ],
+    "showcase3D": {
+      "modelType": "rumah-joglo",
+      "accentColor": "#E3B23C",
+      "roofColor": "#B55A3C",
+      "modelUrl": "/assets/3d/provinces/joglo-yogya.glb",
+      "defaultScale": 1.15,
+      "ambientAudioUrl": "/assets/audio/instruments/gamelan.mp3",
+      "hotspots": [
+        {
+          "id": "tajug-atap",
+          "position": [
+            0,
+            1.55,
+            0
+          ],
+          "litePosition": [
+            50,
+            22
+          ],
+          "title": "Atap Tajug Bertingkat",
+          "fact": "Atap bersusun yang menyejukkan ruangan secara alami di bawah terik matahari."
+        },
+        {
+          "id": "soko-guru",
+          "position": [
+            -0.35,
+            0.72,
+            0.35
+          ],
+          "litePosition": [
+            42,
+            54
+          ],
+          "title": "Empat Tiang Soko Guru",
+          "fact": "Empat tiang kayu jati utama di tengah yang menyangga beban puncak atap Joglo."
+        },
+        {
+          "id": "tumpang-sari",
+          "position": [
+            0,
+            1.05,
+            0.2
+          ],
+          "litePosition": [
+            50,
+            40
+          ],
+          "title": "Balok Tumpang Sari",
+          "fact": "Susunan balok kayu bertingkat terbalik di langit-langit yang dirangkai tanpa paku."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Daerah Istimewa yang dikenal sebagai Kota Pelajar dan pusat pelestarian budaya keraton, batik klasik, serta kerajinan perak Kotagede.",
+      "traditionalHouse": "Bangsal Kencono / Rumah Joglo",
+      "traditionalClothing": "Surjan Lurik & Kebaya",
+      "regionalLanguage": "Bahasa Jawa Yogyakarta",
+      "traditionalDance": "Tari Bedhaya, Tari Beksan",
+      "musicalInstrument": "Gamelan Sekaten, Siter",
+      "traditionalFood": "Gudeg, Bakpia Pathok",
+      "localWisdom": "Filosofi Hamemayu Hayuning Bawana: menjaga keharmonisan, keindahan, dan kelestarian alam semesta.",
+      "didYouKnow": "Motif batik Parang di Yogyakarta dahulu hanya boleh dikenakan oleh keluarga kerajaan sebagai simbol keteguhan hati!"
+    }
+  },
+  {
+    "id": "jawa-timur",
+    "name": "Jawa Timur",
+    "capital": "Surabaya",
+    "regionId": "jawa",
+    "mapPinPosition": [
+      -1.787,
+      0.15,
+      1.689
+    ],
+    "litePinPosition": [
+      395,
+      325.6
+    ],
+    "showcase3D": {
+      "modelType": "rumah-joglo",
+      "accentColor": "#C86446",
+      "roofColor": "#8C4430",
+      "modelUrl": "/assets/3d/provinces/joglo-sinom.glb",
+      "defaultScale": 1.1,
+      "ambientAudioUrl": "/assets/audio/instruments/saronen.mp3",
+      "hotspots": [
+        {
+          "id": "atap-limasan-sinom",
+          "position": [
+            0,
+            1.5,
+            0
+          ],
+          "litePosition": [
+            50,
+            22
+          ],
+          "title": "Atap Joglo Sinom",
+          "fact": "Memiliki tritisan atap keliling yang lebar untuk menahan panas pesisir dan angin gunung."
+        },
+        {
+          "id": "tiang-teras-sinom",
+          "position": [
+            0.42,
+            0.65,
+            0.55
+          ],
+          "litePosition": [
+            60,
+            58
+          ],
+          "title": "Serambi Luas",
+          "fact": "Beranda sekeliling rumah dipakai warga berkumpul dan melestarikan seni macapat."
+        },
+        {
+          "id": "pintu-ukir-jatim",
+          "position": [
+            0,
+            0.72,
+            0.22
+          ],
+          "litePosition": [
+            50,
+            52
+          ],
+          "title": "Ukiran Pintu Jati",
+          "fact": "Motif bunga teratai dan sulur daun melambangkan kesuburan tanah Jawa Timur."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Wilayah paling timur di Pulau Jawa dengan Gunung Bromo yang megah, seni Reog Ponorogo, serta budaya Jawa, Madura, Tengger, dan Osing.",
+      "traditionalHouse": "Joglo Situbondo / Rumah Osing",
+      "traditionalClothing": "Pesa'an Madura & Cak Ning",
+      "regionalLanguage": "Bahasa Jawa, Madura, Osing",
+      "traditionalDance": "Tari Remo, Reog Ponorogo, Gandrung",
+      "musicalInstrument": "Saronen, Angklung Caruk",
+      "traditionalFood": "Rawon, Rujak Cingur, Soto Lamongan",
+      "localWisdom": "Tradisi Karapan Sapi dan Yadnya Kasada yang menumbuhkan rasa syukur atas hasil bumi.",
+      "didYouKnow": "Topeng Singa Barong pada Reog Ponorogo beratnya bisa mencapai 50 kilogram dan diangkat penari menggunakan kekuatan giginya!"
+    }
+  },
+  {
+    "id": "bali",
+    "name": "Bali",
+    "capital": "Denpasar",
+    "regionId": "bali-nusra",
+    "mapPinPosition": [
+      -0.946,
+      0.15,
+      2.187
+    ],
+    "litePinPosition": [
+      444.4,
+      356.7
+    ],
+    "showcase3D": {
+      "modelType": "gapura-bali",
+      "accentColor": "#E3B23C",
+      "roofColor": "#C86446",
+      "modelUrl": "/assets/3d/provinces/gapura-candi-bentar.glb",
+      "defaultScale": 1.12,
+      "ambientAudioUrl": "/assets/audio/instruments/rindik.mp3",
+      "hotspots": [
+        {
+          "id": "candi-bentar",
+          "position": [
+            0,
+            1.2,
+            0.2
+          ],
+          "litePosition": [
+            50,
+            38
+          ],
+          "title": "Gerbang Candi Bentar",
+          "fact": "Dua menara bata merah terbelah simetris melambangkan keseimbangan alam semesta."
+        },
+        {
+          "id": "bale-bengong",
+          "position": [
+            0.45,
+            0.65,
+            -0.35
+          ],
+          "litePosition": [
+            62,
+            58
+          ],
+          "title": "Bale Tempat Berkumpul",
+          "fact": "Paviliun kayu terbuka beratap ijuk untuk keluarga beristirahat dan menenun."
+        },
+        {
+          "id": "ukiran-batu-padas",
+          "position": [
+            -0.45,
+            0.65,
+            0.3
+          ],
+          "litePosition": [
+            36,
+            56
+          ],
+          "title": "Ukiran Batu Padas",
+          "fact": "Motif flora karang yang dipahat langsung oleh pengrajin Bali."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Pulau Dewata yang terkenal di seluruh dunia karena seni tari, ukiran, upacara adat yang lestari, dan keindahan sawah teraseringnya.",
+      "traditionalHouse": "Gapura Candi Bentar & Bale Daja",
+      "traditionalClothing": "Payas Agung & Udeng",
+      "regionalLanguage": "Bahasa Bali",
+      "traditionalDance": "Tari Kecak, Tari Pendet, Tari Legong",
+      "musicalInstrument": "Gamelan Gong Kebyar, Rindik",
+      "traditionalFood": "Ayam Betutu, Sate Lilit",
+      "localWisdom": "Sistem pengairan Subak dan filosofi Tri Hita Karana (harmoni manusia dengan Tuhan, sesama, dan alam).",
+      "didYouKnow": "Tari Kecak tidak memakai alat musik sama sekali—puluhan penari duduk melingkar sambil menyerukan suara 'cak-cak-cak' secara kompak!"
+    }
+  },
+  {
+    "id": "nusa-tenggara-barat",
+    "name": "Nusa Tenggara Barat",
+    "capital": "Mataram",
+    "regionId": "bali-nusra",
+    "mapPinPosition": [
+      -0.64,
+      0.15,
+      2.162
+    ],
+    "litePinPosition": [
+      462.4,
+      355.1
+    ],
+    "showcase3D": {
+      "modelType": "rumah-mbaru-niang",
+      "accentColor": "#E3B23C",
+      "roofColor": "#755838",
+      "modelUrl": "/assets/3d/provinces/bale-tani.glb",
+      "defaultScale": 1.05,
+      "ambientAudioUrl": "/assets/audio/instruments/gendang-beleq.mp3",
+      "hotspots": [
+        {
+          "id": "atap-alang-gunung",
+          "position": [
+            0,
+            1.48,
+            0
+          ],
+          "litePosition": [
+            50,
+            24
+          ],
+          "title": "Atap Alang-alang Curam",
+          "fact": "Atap menjuntai hampir menyentuh lantai sehingga udara di dalam rumah tetap adem."
+        },
+        {
+          "id": "lantai-tanah-liat",
+          "position": [
+            0,
+            0.45,
+            0.45
+          ],
+          "litePosition": [
+            50,
+            70
+          ],
+          "title": "Lantai Tanah Liat",
+          "fact": "Campuran tanah liat dan sekam membuat lantai kuat, bersih, dan sejuk saat siang."
+        },
+        {
+          "id": "pintu-kayu-sasak",
+          "position": [
+            0,
+            0.72,
+            0.52
+          ],
+          "litePosition": [
+            50,
+            56
+          ],
+          "title": "Pintu Kayu Rendah",
+          "fact": "Bentuk pintu mengingatkan siapa pun agar selalu bersikap rendah hati."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Meliputi Pulau Lombok dan Pulau Sumbawa yang memukau dengan Gunung Rinjani, desa adat Sade, dan tenun ikat yang cerah.",
+      "traditionalHouse": "Bale Tani & Uma Lengge",
+      "traditionalClothing": "Lambung & Pegon Sasak",
+      "regionalLanguage": "Bahasa Sasak, Samawa, Mbojo",
+      "traditionalDance": "Tari Gandrung Lombok, Tari Wura Bongi Monca",
+      "musicalInstrument": "Gendang Beleq",
+      "traditionalFood": "Ayam Taliwang, Plecing Kangkung",
+      "localWisdom": "Tradisi Bau Nyale serta semangat gotong royong membangun lumbung padi bersama (Alang).",
+      "didYouKnow": "Gendang Beleq artinya 'Gendang Besar'—ukurannya bisa setinggi bahu orang dewasa dan suaranya menggelegar membangkitkan semangat!"
+    }
+  },
+  {
+    "id": "nusa-tenggara-timur",
+    "name": "Nusa Tenggara Timur",
+    "capital": "Kupang",
+    "regionId": "bali-nusra",
+    "mapPinPosition": [
+      1.91,
+      0.15,
+      2.727
+    ],
+    "litePinPosition": [
+      612.2,
+      390.4
+    ],
+    "showcase3D": {
+      "modelType": "rumah-mbaru-niang",
+      "accentColor": "#C86446",
+      "roofColor": "#5E4834",
+      "modelUrl": "/assets/3d/provinces/mbaru-niang.glb",
+      "defaultScale": 1.15,
+      "ambientAudioUrl": "/assets/audio/instruments/sasando.mp3",
+      "hotspots": [
+        {
+          "id": "kerucut-ijuk",
+          "position": [
+            0,
+            1.58,
+            0
+          ],
+          "litePosition": [
+            50,
+            18
+          ],
+          "title": "Atap Kerucut Mbaru Niang",
+          "fact": "Menjulang hingga 15 meter dengan 5 tingkat ruang untuk keluarga hingga tempat menyimpan benih."
+        },
+        {
+          "id": "rangka-bambu-rotan",
+          "position": [
+            0,
+            0.85,
+            0.45
+          ],
+          "litePosition": [
+            50,
+            48
+          ],
+          "title": "Ikatan Rotan Tanpa Paku",
+          "fact": "Seluruh rangka kayu dan bambu diikat kuat dengan tali rotan agar lentur diterpa angin pegunungan."
+        },
+        {
+          "id": "lingkar-persatuan",
+          "position": [
+            -0.42,
+            0.45,
+            0.35
+          ],
+          "litePosition": [
+            38,
+            70
+          ],
+          "title": "Denah Lingkar",
+          "fact": "Bentuk melingkar melambangkan kesetaraan dan persatuan masyarakat Wae Rebo."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Provinsi kepulauan dengan kekayaan Taman Nasional Komodo, Danau Tiga Warna Kelimutu, desa adat Wae Rebo, dan tenun ikat yang sangat halus.",
+      "traditionalHouse": "Mbaru Niang & Musalaki",
+      "traditionalClothing": "Tenun Ikat & Ti'i Langga",
+      "regionalLanguage": "Bahasa Manggarai, Rote, Tetun, Lamaholot",
+      "traditionalDance": "Tari Caci, Tari Likurai",
+      "musicalInstrument": "Sasando",
+      "traditionalFood": "Jagung Bose, Se'i Daging",
+      "localWisdom": "Tradisi menenun dengan pewarna alami dari akar mengkudu dan daun tarum yang ramah lingkungan.",
+      "didYouKnow": "Alat musik Sasando dari Pulau Rote memakai wadah resonansi dari anyaman daun lontar sehingga suaranya merdu bagai harpa!"
+    }
+  },
+  {
+    "id": "kalimantan-barat",
+    "name": "Kalimantan Barat",
+    "capital": "Pontianak",
+    "regionId": "kalimantan",
+    "mapPinPosition": [
+      -2.948,
+      0.15,
+      -0.882
+    ],
+    "litePinPosition": [
+      326.8,
+      164.9
+    ],
+    "showcase3D": {
+      "modelType": "rumah-betang",
+      "accentColor": "#C86446",
+      "roofColor": "#634634",
+      "modelUrl": "/assets/3d/provinces/rumah-radakng.glb",
+      "defaultScale": 1.12,
+      "ambientAudioUrl": "/assets/audio/instruments/sape.mp3",
+      "hotspots": [
+        {
+          "id": "atap-memanjang",
+          "position": [
+            0,
+            1.4,
+            0
+          ],
+          "litePosition": [
+            50,
+            26
+          ],
+          "title": "Atap Panjang Sirap Ulin",
+          "fact": "Menaungi puluhan bilik keluarga besar Suku Dayak di bawah satu atap kebersamaan."
+        },
+        {
+          "id": "tangga-hejot",
+          "position": [
+            0,
+            0.42,
+            0.65
+          ],
+          "litePosition": [
+            50,
+            72
+          ],
+          "title": "Tangga Kayu Hejot",
+          "fact": "Tangga bertakik dari satu batang kayu utuh yang dahulu dapat ditarik ke atas saat malam."
+        },
+        {
+          "id": "serambi-pante",
+          "position": [
+            -0.58,
+            0.72,
+            0.42
+          ],
+          "litePosition": [
+            32,
+            54
+          ],
+          "title": "Serambi Pante",
+          "fact": "Beranda panjang untuk menjemur padi, menganyam rotan, dan menggelar upacara adat."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Dilalui garis Khatulistiwa di Kota Pontianak serta dialiri Sungai Kapuas yang menjadi sungai terpanjang di Indonesia.",
+      "traditionalHouse": "Rumah Radakng (Rumah Betang)",
+      "traditionalClothing": "King Baba & King Bibinge",
+      "regionalLanguage": "Bahasa Dayak, Melayu Pontianak",
+      "traditionalDance": "Tari Monong, Tari Jonggan",
+      "musicalInstrument": "Sape, Kangkuang",
+      "traditionalFood": "Bubur Pedas, Pengkang",
+      "localWisdom": "Hidup rukun ratusan warga dalam satu Rumah Radakng tanpa membeda-bedakan tugas gotong royong.",
+      "didYouKnow": "Rumah Radakng di Pontianak panjangnya bisa mencapai lebih dari 130 meter dan menampung ratusan orang!"
+    }
+  },
+  {
+    "id": "kalimantan-tengah",
+    "name": "Kalimantan Tengah",
+    "capital": "Palangka Raya",
+    "regionId": "kalimantan",
+    "mapPinPosition": [
+      -1.389,
+      0.15,
+      -0.103
+    ],
+    "litePinPosition": [
+      418.4,
+      213.6
+    ],
+    "showcase3D": {
+      "modelType": "rumah-betang",
+      "accentColor": "#E3B23C",
+      "roofColor": "#573E2E",
+      "modelUrl": "/assets/3d/provinces/rumah-betang.glb",
+      "defaultScale": 1.1,
+      "ambientAudioUrl": "/assets/audio/instruments/kacapi-dayak.mp3",
+      "hotspots": [
+        {
+          "id": "hiasan-burung-enggang",
+          "position": [
+            0.75,
+            1.38,
+            0
+          ],
+          "litePosition": [
+            70,
+            28
+          ],
+          "title": "Ukiran Burung Enggang",
+          "fact": "Burung Enggang dianggap simbol kebijaksanaan dan kesucian bagi masyarakat Dayak."
+        },
+        {
+          "id": "balai-tengah",
+          "position": [
+            0,
+            0.78,
+            0.45
+          ],
+          "litePosition": [
+            50,
+            52
+          ],
+          "title": "Ruang Los Tengah",
+          "fact": "Menjadi pusat pertemuan adat, tarian penyambutan, dan musyawarah warga."
+        },
+        {
+          "id": "tiang-ulin",
+          "position": [
+            -0.6,
+            0.35,
+            0.4
+          ],
+          "litePosition": [
+            34,
+            74
+          ],
+          "title": "Tiang Kayu Ulin",
+          "fact": "Kayu besi Kalimantan yang mampu bertahan ratusan tahun menghadapi pasang surut sungai."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Wilayah hutan hujan tropis yang menjadi rumah bagi Taman Nasional Tanjung Puting—pusat pelestarian orangutan Kalimantan.",
+      "traditionalHouse": "Rumah Betang",
+      "traditionalClothing": "Sangkarut",
+      "regionalLanguage": "Bahasa Dayak Ngaju, Ot Danum",
+      "traditionalDance": "Tari Tambun dan Bungai, Tari Manasai",
+      "musicalInstrument": "Garantung, Kacapi Dayak",
+      "traditionalFood": "Juhu Singkah (Sayur Umbut Rotan)",
+      "localWisdom": "Falsafah Huma Betang: hidup damai, jujur, dan saling menghargai meski berbeda suku atau agama.",
+      "didYouKnow": "Sayur khas Kalimantan Tengah, Juhu Singkah, dibuat dari pucuk rotan muda yang rasanya gurih sedikit renyah!"
+    }
+  },
+  {
+    "id": "kalimantan-selatan",
+    "name": "Kalimantan Selatan",
+    "capital": "Banjarbaru",
+    "regionId": "kalimantan",
+    "mapPinPosition": [
+      -1.161,
+      0.15,
+      0.292
+    ],
+    "litePinPosition": [
+      431.8,
+      238.2
+    ],
+    "showcase3D": {
+      "modelType": "rumah-limas",
+      "accentColor": "#E3B23C",
+      "roofColor": "#5C4030",
+      "modelUrl": "/assets/3d/provinces/bubungan-tinggi.glb",
+      "defaultScale": 1.1,
+      "ambientAudioUrl": "/assets/audio/instruments/panting.mp3",
+      "hotspots": [
+        {
+          "id": "atap-tajam-tinggi",
+          "position": [
+            0,
+            1.58,
+            0
+          ],
+          "litePosition": [
+            50,
+            18
+          ],
+          "title": "Atap Bubungan Tinggi",
+          "fact": "Menjulang curam dengan sudut lancip untuk mengalirkan hujan deras dan menahan panas."
+        },
+        {
+          "id": "ukiran-jamang",
+          "position": [
+            0,
+            1.15,
+            0.55
+          ],
+          "litePosition": [
+            50,
+            36
+          ],
+          "title": "Lisplang Berukir Jamang",
+          "fact": "Ukiran kayu halus bermotif bunga melati dan sulur di tepi serambi depan."
+        },
+        {
+          "id": "tiang-kayu-halaban",
+          "position": [
+            -0.45,
+            0.35,
+            0.45
+          ],
+          "litePosition": [
+            38,
+            74
+          ],
+          "title": "Panggung Tepi Sungai",
+          "fact": "Memudahkan warga beraktivitas dengan perahu jukung di sekitar rumah."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Dikenal sebagai Negeri Seribu Sungai dengan pasar terapung Lok Baintan yang unik serta kerajinan kain Sasirangan.",
+      "traditionalHouse": "Rumah Bubungan Tinggi",
+      "traditionalClothing": "Baamar Galung Pancar Matahari",
+      "regionalLanguage": "Bahasa Banjar",
+      "traditionalDance": "Tari Baksa Kembang",
+      "musicalInstrument": "Panting, Babun",
+      "traditionalFood": "Soto Banjar, Ketupat Kandangan",
+      "localWisdom": "Budaya berdagang jujur dan ramah di Pasar Terapung menggunakan perahu kayu jukung.",
+      "didYouKnow": "Kain Sasirangan dibuat dengan cara diikat atau dijelujur benang sebelum dicelup warna sehingga menghasilkan pola pelangi!"
+    }
+  },
+  {
+    "id": "kalimantan-timur",
+    "name": "Kalimantan Timur",
+    "capital": "Samarinda",
+    "regionId": "kalimantan",
+    "mapPinPosition": [
+      -0.289,
+      0.15,
+      -0.711
+    ],
+    "litePinPosition": [
+      483,
+      175.6
+    ],
+    "showcase3D": {
+      "modelType": "rumah-betang",
+      "accentColor": "#C86446",
+      "roofColor": "#4A3525",
+      "modelUrl": "/assets/3d/provinces/rumah-lamin.glb",
+      "defaultScale": 1.12,
+      "ambientAudioUrl": "/assets/audio/instruments/sampe.mp3",
+      "hotspots": [
+        {
+          "id": "patung-blontang",
+          "position": [
+            -0.65,
+            0.55,
+            0.55
+          ],
+          "litePosition": [
+            30,
+            62
+          ],
+          "title": "Patung Kayu Blontang",
+          "fact": "Patung penjaga berukir di halaman depan Rumah Lamin sebagai lambang perlindungan."
+        },
+        {
+          "id": "motif-lamin",
+          "position": [
+            0,
+            0.85,
+            0.48
+          ],
+          "litePosition": [
+            50,
+            50
+          ],
+          "title": "Motif Ukiran Dayak",
+          "fact": "Dinding dipenuhi warna cerah kuning, merah, hitam, dan putih dengan motif sulur pakis."
+        },
+        {
+          "id": "atap-lamin",
+          "position": [
+            0,
+            1.42,
+            0
+          ],
+          "litePosition": [
+            50,
+            26
+          ],
+          "title": "Atap Sirap Papan",
+          "fact": "Terbuat dari ribuan keping papan kayu ulin tipis yang sangat sejuk di dalam ruangan."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Wilayah Sungai Mahakam yang juga menjadi lokasi Ibu Kota Nusantara (IKN), kerajaan tertua Kutai, dan kepulauan Derawan.",
+      "traditionalHouse": "Rumah Lamin",
+      "traditionalClothing": "Ta'a & Sapei Sapaq",
+      "regionalLanguage": "Bahasa Kutai, Dayak Kenyah, Banjar",
+      "traditionalDance": "Tari Hudoq, Tari Gong",
+      "musicalInstrument": "Sampe (Sape)",
+      "traditionalFood": "Nasi Bekepor, Amplang Samarinda",
+      "localWisdom": "Tari Hudoq yang menjadi doa syukur serta permohonan kesuburan ladang tanpa merusak hutan.",
+      "didYouKnow": "Prasasti Yupa dari Kerajaan Kutai di Kalimantan Timur adalah bukti tertulis tertua dalam sejarah Nusantara!"
+    }
+  },
+  {
+    "id": "kalimantan-utara",
+    "name": "Kalimantan Utara",
+    "capital": "Tanjung Selor",
+    "regionId": "kalimantan",
+    "mapPinPosition": [
+      -0.218,
+      0.15,
+      -1.899
+    ],
+    "litePinPosition": [
+      487.2,
+      101.3
+    ],
+    "showcase3D": {
+      "modelType": "rumah-betang",
+      "accentColor": "#7A9A7E",
+      "roofColor": "#5E4332",
+      "modelUrl": "/assets/3d/provinces/rumah-baloy.glb",
+      "defaultScale": 1.08,
+      "ambientAudioUrl": "/assets/audio/instruments/jatung-utang.mp3",
+      "hotspots": [
+        {
+          "id": "lubung-kilong",
+          "position": [
+            0,
+            1.4,
+            0
+          ],
+          "litePosition": [
+            50,
+            26
+          ],
+          "title": "Empat Ruang Baloy",
+          "fact": "Memiliki ruang khusus untuk menerima tamu, musyawarah adat, dan ruang istirahat."
+        },
+        {
+          "id": "lubung-intamu",
+          "position": [
+            0,
+            0.72,
+            0.55
+          ],
+          "litePosition": [
+            50,
+            56
+          ],
+          "title": "Lubung Intamu",
+          "fact": "Ruang tengah luas tempat masyarakat suku Tidung berkumpul membahas masalah desa."
+        },
+        {
+          "id": "kolam-ikan-baloy",
+          "position": [
+            0.55,
+            0.35,
+            0.48
+          ],
+          "litePosition": [
+            66,
+            74
+          ],
+          "title": "Panggung Kayu Alam",
+          "fact": "Berdiri di atas tiang kayu menghadap arah utara sesuai tradisi Suku Tidung."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Provinsi termuda di Pulau Kalimantan yang berbatasan langsung dengan Malaysia dan memiliki hutan bakau serta sungai-sungai jernih.",
+      "traditionalHouse": "Rumah Baloy",
+      "traditionalClothing": "Ta'a & Baju Suku Tidung",
+      "regionalLanguage": "Bahasa Tidung, Bulungan, Dayak Lundayeh",
+      "traditionalDance": "Tari Jepen, Tari Jugit",
+      "musicalInstrument": "Jatung Utang, Gambus",
+      "traditionalFood": "Kepiting Soka, Tudai",
+      "localWisdom": "Pelestarian ekosistem mangrove dan perairan pesisir secara bergiliran oleh warga.",
+      "didYouKnow": "Pintu utama Rumah Baloy Suku Tidung selalu dibangun menghadap utara sedangkan ruang pemimpinnya menghadap selatan!"
+    }
+  },
+  {
+    "id": "sulawesi-utara",
+    "name": "Sulawesi Utara",
+    "capital": "Manado",
+    "regionId": "sulawesi",
+    "mapPinPosition": [
+      2.329,
+      0.15,
+      -1.412
+    ],
+    "litePinPosition": [
+      636.8,
+      131.8
+    ],
+    "showcase3D": {
+      "modelType": "rumah-baileo",
+      "accentColor": "#5C8299",
+      "roofColor": "#7B4F38",
+      "modelUrl": "/assets/3d/provinces/walewangko.glb",
+      "defaultScale": 1.08,
+      "ambientAudioUrl": "/assets/audio/instruments/kolintang.mp3",
+      "hotspots": [
+        {
+          "id": "dua-tangga-depan",
+          "position": [
+            0,
+            0.52,
+            0.65
+          ],
+          "litePosition": [
+            50,
+            66
+          ],
+          "title": "Dua Tangga Simetris",
+          "fact": "Tangga kiri dan kanan melambangkan keterbukaan serta rasa aman bagi setiap tamu."
+        },
+        {
+          "id": "atap-daun-rumbia",
+          "position": [
+            0,
+            1.45,
+            0
+          ],
+          "litePosition": [
+            50,
+            26
+          ],
+          "title": "Atap Daun Rumbia",
+          "fact": "Menjaga ruang dalam tetap sejuk dan nyaman sepanjang tahun."
+        },
+        {
+          "id": "kolong-walewangko",
+          "position": [
+            -0.45,
+            0.35,
+            0.4
+          ],
+          "litePosition": [
+            36,
+            74
+          ],
+          "title": "Tiang Kayu Cempaka",
+          "fact": "Bangunan panggung tinggi yang kokoh di daerah dataran tinggi Minahasa."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Berada di ujung utara Pulau Sulawesi, terkenal dengan Taman Laut Bunaken, Danau Tondano, dan semboyan kerukunan Torang Samua Basudara.",
+      "traditionalHouse": "Rumah Walewangko",
+      "traditionalClothing": "Laku Tepu & Baju Karai",
+      "regionalLanguage": "Bahasa Minahasa, Manado, Sangihe",
+      "traditionalDance": "Tari Maengket, Tari Kabasaran",
+      "musicalInstrument": "Kolintang, Musik Bambu",
+      "traditionalFood": "Tinutuan (Bubur Manado), Cakalang Fufu",
+      "localWisdom": "Tradisi Mapalus: bekerja bersama secara sukarela di sawah atau saat membangun rumah.",
+      "didYouKnow": "Kolintang berasal dari kata 'tong-ting-tang' yang merupakan bunyi nyaring bilah kayu ringan ketika dipukul!"
+    }
+  },
+  {
+    "id": "gorontalo",
+    "name": "Gorontalo",
+    "capital": "Gorontalo",
+    "regionId": "sulawesi",
+    "mapPinPosition": [
+      1.723,
+      0.15,
+      -1.081
+    ],
+    "litePinPosition": [
+      601.2,
+      152.4
+    ],
+    "showcase3D": {
+      "modelType": "rumah-baileo",
+      "accentColor": "#E3B23C",
+      "roofColor": "#6B4C35",
+      "modelUrl": "/assets/3d/provinces/dulohupa.glb",
+      "defaultScale": 1.05,
+      "ambientAudioUrl": "/assets/audio/instruments/polopalo.mp3",
+      "hotspots": [
+        {
+          "id": "atap-bersusun-dulohupa",
+          "position": [
+            0,
+            1.48,
+            0
+          ],
+          "litePosition": [
+            50,
+            24
+          ],
+          "title": "Atap Dua Susun",
+          "fact": "Melambangkan keselarasan antara aturan adat dan ajaran kebaikan."
+        },
+        {
+          "id": "anjungan-musyawarah",
+          "position": [
+            0,
+            0.72,
+            0.56
+          ],
+          "litePosition": [
+            50,
+            56
+          ],
+          "title": "Ruang Musyawarah",
+          "fact": "Tempat pemuka adat bermusyawarah mencari mufakat demi kepentingan masyarakat."
+        },
+        {
+          "id": "tangga-toliya",
+          "position": [
+            0.42,
+            0.45,
+            0.5
+          ],
+          "litePosition": [
+            60,
+            72
+          ],
+          "title": "Tangga Kiri dan Kanan",
+          "fact": "Membantu alur keluar-masuk tamu dengan tertib saat upacara adat."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Serambi Madinah di Teluk Tomini yang kaya tradisi kerajinan sulaman Karawo serta memiliki keindahan hiu paus di perairan Botubarani.",
+      "traditionalHouse": "Rumah Dulohupa",
+      "traditionalClothing": "Biliu & Makuta",
+      "regionalLanguage": "Bahasa Gorontalo",
+      "traditionalDance": "Tari Dana-Dana, Tari Polopalo",
+      "musicalInstrument": "Polopalo, Marwas",
+      "traditionalFood": "Binte Biluhuta (Milu Siram)",
+      "localWisdom": "Tradisi Huyula (tolong-menolong warga saat ada acara keluarga atau panen).",
+      "didYouKnow": "Sulaman kain Karawo membutuhkan kesabaran tinggi—benang kain harus diiris lalu diikat ulang menjadi gambar yang indah!"
+    }
+  },
+  {
+    "id": "sulawesi-tengah",
+    "name": "Sulawesi Tengah",
+    "capital": "Palu",
+    "regionId": "sulawesi",
+    "mapPinPosition": [
+      0.637,
+      0.15,
+      -0.569
+    ],
+    "litePinPosition": [
+      537.4,
+      184.4
+    ],
+    "showcase3D": {
+      "modelType": "rumah-tongkonan",
+      "accentColor": "#C86446",
+      "roofColor": "#5E4332",
+      "modelUrl": "/assets/3d/provinces/souraja.glb",
+      "defaultScale": 1.05,
+      "ambientAudioUrl": "/assets/audio/instruments/lalove.mp3",
+      "hotspots": [
+        {
+          "id": "atap-surya",
+          "position": [
+            0,
+            1.5,
+            0
+          ],
+          "litePosition": [
+            50,
+            22
+          ],
+          "title": "Atap Lancip Tambi",
+          "fact": "Atap rumah adat Tambi di Lembah Lore berbentuk limas lancip yang tahan angin lembah."
+        },
+        {
+          "id": "ukiran-kerbau-tambi",
+          "position": [
+            0,
+            0.85,
+            0.45
+          ],
+          "litePosition": [
+            50,
+            48
+          ],
+          "title": "Ukiran Kepala Kerbau",
+          "fact": "Dipasang di bagian depan sebagai lambang ketekunan dan kesuburan lahan pertanian."
+        },
+        {
+          "id": "dinding-papan-kayu",
+          "position": [
+            -0.4,
+            0.55,
+            0.4
+          ],
+          "litePosition": [
+            38,
+            66
+          ],
+          "title": "Dinding Papan Lebar",
+          "fact": "Terbuat dari kayu keras pegunungan yang dirangkai rapat."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Provinsi terluas di Pulau Sulawesi yang memiliki Lembah Bada penuh patung megalitik kuno serta Danau Poso yang jernih.",
+      "traditionalHouse": "Souraja & Rumah Tambi",
+      "traditionalClothing": "Nggembe & Koje",
+      "regionalLanguage": "Bahasa Kaili, Pamona, Banggai",
+      "traditionalDance": "Tari Dero, Tari Lumense",
+      "musicalInstrument": "Lalove (Seruling), Ganda",
+      "traditionalFood": "Kaledo, Uta Dada",
+      "localWisdom": "Tari Dero yang ditarikan bergandengan tangan melingkar oleh seluruh warga tanpa memandang usia.",
+      "didYouKnow": "Di Lembah Bada dan Napu terdapat ratusan patung batu raksasa (megalitik) yang sudah berusia ribuan tahun!"
+    }
+  },
+  {
+    "id": "sulawesi-barat",
+    "name": "Sulawesi Barat",
+    "capital": "Mamuju",
+    "regionId": "sulawesi",
+    "mapPinPosition": [
+      0.303,
+      0.15,
+      0.064
+    ],
+    "litePinPosition": [
+      517.8,
+      224
+    ],
+    "showcase3D": {
+      "modelType": "rumah-baileo",
+      "accentColor": "#5C8299",
+      "roofColor": "#634634",
+      "modelUrl": "/assets/3d/provinces/boyang.glb",
+      "defaultScale": 1.05,
+      "ambientAudioUrl": "/assets/audio/instruments/keke.mp3",
+      "hotspots": [
+        {
+          "id": "atap-tumbaq-layar",
+          "position": [
+            0,
+            1.48,
+            0.2
+          ],
+          "litePosition": [
+            50,
+            24
+          ],
+          "title": "Ornamen Tumbaq Layar",
+          "fact": "Bentuk segitiga di bagian depan atap rumah Boyang penanda rumah adat Mandar."
+        },
+        {
+          "id": "kolong-boyang",
+          "position": [
+            0,
+            0.4,
+            0.45
+          ],
+          "litePosition": [
+            50,
+            72
+          ],
+          "title": "Tiang Kayu Panggung",
+          "fact": "Ditopang tiang kayu kokoh setinggi dua meter dan diletakkan di atas batu datar."
+        },
+        {
+          "id": "tangga-depan-boyang",
+          "position": [
+            0.35,
+            0.52,
+            0.62
+          ],
+          "litePosition": [
+            58,
+            66
+          ],
+          "title": "Tangga Berpegangan",
+          "fact": "Menghubungkan halaman dengan ruang utama rumah Boyang."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Terletak di pesisir barat Sulawesi, rumah bagi pelaut ulung Suku Mandar dengan perahu bercadik cepat bernama Sandeq.",
+      "traditionalHouse": "Rumah Adat Boyang",
+      "traditionalClothing": "Pattuqduq Towaine & Lipa Saqbe",
+      "regionalLanguage": "Bahasa Mandar",
+      "traditionalDance": "Tari Pattuddu",
+      "musicalInstrument": "Kecaping Mandar, Keke",
+      "traditionalFood": "Jepa, Bau Peapi",
+      "localWisdom": "Tradisi melaut bersama dan menjaga kekayaan ikan di Teluk Mandar.",
+      "didYouKnow": "Perahu layar Sandeq dari Sulawesi Barat adalah perahu layar tradisional tercepat di dunia yang hanya digerakkan tenaga angin!"
+    }
+  },
+  {
+    "id": "sulawesi-selatan",
+    "name": "Sulawesi Selatan",
+    "capital": "Makassar",
+    "regionId": "sulawesi",
+    "mapPinPosition": [
+      0.487,
+      0.15,
+      0.939
+    ],
+    "litePinPosition": [
+      528.6,
+      278.7
+    ],
+    "showcase3D": {
+      "modelType": "rumah-tongkonan",
+      "accentColor": "#E3B23C",
+      "roofColor": "#3C2D23",
+      "modelUrl": "/assets/3d/provinces/tongkonan.glb",
+      "defaultScale": 1.15,
+      "ambientAudioUrl": "/assets/audio/instruments/kacapi-bugis.mp3",
+      "hotspots": [
+        {
+          "id": "atap-perahu-tongkonan",
+          "position": [
+            0,
+            1.55,
+            0
+          ],
+          "litePosition": [
+            50,
+            20
+          ],
+          "title": "Atap Melengkung Perahu",
+          "fact": "Terbuat dari susunan bambu bertumpuk yang melambangkan perahu leluhur."
+        },
+        {
+          "id": "tanduk-tongkonan",
+          "position": [
+            0,
+            0.92,
+            0.65
+          ],
+          "litePosition": [
+            50,
+            48
+          ],
+          "title": "Deretan Tanduk Kerbau",
+          "fact": "Hiasan tanduk pada tiang depan menandakan penghormatan dan persatuan keluarga besar."
+        },
+        {
+          "id": "ukiran-passura",
+          "position": [
+            -0.4,
+            0.72,
+            0.45
+          ],
+          "litePosition": [
+            36,
+            58
+          ],
+          "title": "Ukiran Passura",
+          "fact": "Ukiran berwarna merah, kuning, putih, dan hitam sebagai pengingat nasihat leluhur."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Provinsi di selatan Sulawesi yang kaya tradisi bahari Bugis-Makassar pembuat Kapal Pinisi serta keunikan budaya dataran tinggi Tana Toraja.",
+      "traditionalHouse": "Rumah Tongkonan & Bola Soba",
+      "traditionalClothing": "Baju Bodo & Jas Tutu",
+      "regionalLanguage": "Bahasa Bugis, Makassar, Toraja",
+      "traditionalDance": "Tari Kipas Pakarena",
+      "musicalInstrument": "Kecapi Bugis, Pa'pelle",
+      "traditionalFood": "Coto Makassar, Kapurung, Pisang Epe",
+      "localWisdom": "Semangat Siri' na Pacce: menjaga kehormatan diri sekaligus merasakan kepedihan sesama untuk saling menolong.",
+      "didYouKnow": "Seni pembuatan perahu layar kayu Pinisi dari Bulukumba telah diakui UNESCO sebagai Warisan Budaya Takbenda Dunia!"
+    }
+  },
+  {
+    "id": "sulawesi-tenggara",
+    "name": "Sulawesi Tenggara",
+    "capital": "Kendari",
+    "regionId": "sulawesi",
+    "mapPinPosition": [
+      1.535,
+      0.15,
+      0.53
+    ],
+    "litePinPosition": [
+      590.2,
+      253.1
+    ],
+    "showcase3D": {
+      "modelType": "rumah-baileo",
+      "accentColor": "#5C8299",
+      "roofColor": "#634634",
+      "modelUrl": "/assets/3d/provinces/malige-buton.glb",
+      "defaultScale": 1.08,
+      "ambientAudioUrl": "/assets/audio/instruments/kanda-wuta.mp3",
+      "hotspots": [
+        {
+          "id": "pasak-kayu-malige",
+          "position": [
+            -0.45,
+            0.55,
+            0.45
+          ],
+          "litePosition": [
+            36,
+            62
+          ],
+          "title": "Konstruksi Tanpa Paku",
+          "fact": "Istana Malige Buton bertingkat empat namun seluruh kayunya dirangkai memakai pasak kayu."
+        },
+        {
+          "id": "atap-naga",
+          "position": [
+            0,
+            1.5,
+            0
+          ],
+          "litePosition": [
+            50,
+            24
+          ],
+          "title": "Ornamen Nanas & Naga",
+          "fact": "Puncak atap berhias buah nanas ukir yang melambangkan ketahanan dan kesuburan."
+        },
+        {
+          "id": "serambi-banua-tada",
+          "position": [
+            0,
+            0.78,
+            0.55
+          ],
+          "litePosition": [
+            50,
+            52
+          ],
+          "title": "Tingkat Ruang Banua Tada",
+          "fact": "Bentuk rumah siku kayu yang lapang untuk tempat berkumpul keluarga."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Memiliki Taman Nasional Laut Wakatobi sebagai surga terumbu karang dunia dan Benteng Keraton Buton yang megah.",
+      "traditionalHouse": "Banua Tada & Istana Malige",
+      "traditionalClothing": "Babu Nggawi & Kombo",
+      "regionalLanguage": "Bahasa Tolaki, Wolio (Buton), Muna",
+      "traditionalDance": "Tari Lulo, Tari Balumpa",
+      "musicalInstrument": "Kanda-kanda Wuta, Dimba",
+      "traditionalFood": "Sinonggi, Kabuto",
+      "localWisdom": "Tradisi Posuo dan Tari Lulo yang menyatukan warga dalam suasana penuh kegembiraan.",
+      "didYouKnow": "Benteng Keraton Buton di Baubau memiliki keliling hampir 2,7 kilometer dan menjadi benteng batu terluas di dunia!"
+    }
+  },
+  {
+    "id": "maluku-utara",
+    "name": "Maluku Utara",
+    "capital": "Sofifi",
+    "regionId": "maluku",
+    "mapPinPosition": [
+      3.193,
+      0.15,
+      -1.166
+    ],
+    "litePinPosition": [
+      687.6,
+      147.1
+    ],
+    "showcase3D": {
+      "modelType": "rumah-baileo",
+      "accentColor": "#C86446",
+      "roofColor": "#5E4332",
+      "modelUrl": "/assets/3d/provinces/sasadu.glb",
+      "defaultScale": 1.08,
+      "ambientAudioUrl": "/assets/audio/instruments/tifa-malut.mp3",
+      "hotspots": [
+        {
+          "id": "atap-sagu-sasadu",
+          "position": [
+            0,
+            1.48,
+            0
+          ],
+          "litePosition": [
+            50,
+            24
+          ],
+          "title": "Atap Daun Sagu Berlapis",
+          "fact": "Dibentuk menyerupai perahu sebagai pengingat jati diri masyarakat kepulauan."
+        },
+        {
+          "id": "pintu-tanpa-daun",
+          "position": [
+            0,
+            0.68,
+            0.6
+          ],
+          "litePosition": [
+            50,
+            58
+          ],
+          "title": "Pintu Terbuka Delapan Arah",
+          "fact": "Rumah Sasadu terbuka tanpa pintu penutup agar semua warga boleh masuk bermusyawarah."
+        },
+        {
+          "id": "tiang-kayu-linggua",
+          "position": [
+            -0.45,
+            0.45,
+            0.45
+          ],
+          "litePosition": [
+            36,
+            70
+          ],
+          "title": "Tiang Kayu Linggua",
+          "fact": "Ditopang batang pohon sagu dan kayu keras lokal yang sangat kuat."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Kepulauan rempah-rempah bersejarah—tempat asal tanaman cengkih dan pala dunia—meliputi Pulau Ternate, Tidore, dan Halmahera.",
+      "traditionalHouse": "Rumah Sasadu (Hibualamo)",
+      "traditionalClothing": "Manteren Lamo & Kimun Gia",
+      "regionalLanguage": "Bahasa Ternate, Tidore, Tobelo",
+      "traditionalDance": "Tari Soya-soya, Tari Cakalele",
+      "musicalInstrument": "Tifa, Fu (Kerang Tiup)",
+      "traditionalFood": "Gohu Ikan, Popeda Kuah Kuning",
+      "localWisdom": "Tradisi makan bersama di Rumah Sasadu saat panen raya sebagai ungkapan syukur kepada Tuhan.",
+      "didYouKnow": "Pohon cengkih tertua di dunia bernama 'Afo' yang berusia ratusan tahun tumbuh subur di lereng Gunung Gamalama, Ternate!"
+    }
+  },
+  {
+    "id": "maluku",
+    "name": "Maluku",
+    "capital": "Ambon",
+    "regionId": "maluku",
+    "mapPinPosition": [
+      3.466,
+      0.15,
+      0.423
+    ],
+    "litePinPosition": [
+      703.6,
+      246.4
+    ],
+    "showcase3D": {
+      "modelType": "rumah-baileo",
+      "accentColor": "#E3B23C",
+      "roofColor": "#634634",
+      "modelUrl": "/assets/3d/provinces/baileo.glb",
+      "defaultScale": 1.15,
+      "ambientAudioUrl": "/assets/audio/instruments/totobuang.mp3",
+      "hotspots": [
+        {
+          "id": "ruang-terbuka-baileo",
+          "position": [
+            0,
+            0.72,
+            0.55
+          ],
+          "litePosition": [
+            50,
+            56
+          ],
+          "title": "Balai Tanpa Dinding",
+          "fact": "Keterbukaan dinding melambangkan keadilan dan keterbukaan pikiran dalam musyawarah."
+        },
+        {
+          "id": "ukiran-ayam-anjing",
+          "position": [
+            0.45,
+            0.92,
+            0.45
+          ],
+          "litePosition": [
+            62,
+            46
+          ],
+          "title": "Ornamen Ukiran Kayu",
+          "fact": "Simbol keberanian, kesetiaan, dan persaudaraan antarwarga negeri."
+        },
+        {
+          "id": "batu-pamali",
+          "position": [
+            -0.5,
+            0.3,
+            0.5
+          ],
+          "litePosition": [
+            35,
+            76
+          ],
+          "title": "Batu Pamali",
+          "fact": "Batu adat di depan rumah tempat meletakkan janji persatuan."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Provinsi berjuluk Kepulauan Seribu Pulau dengan Kota Ambon yang diakui UNESCO sebagai Kota Musik Dunia.",
+      "traditionalHouse": "Rumah Baileo",
+      "traditionalClothing": "Baju Cele",
+      "regionalLanguage": "Bahasa Ambon, Kei, Buru",
+      "traditionalDance": "Tari Cakalele, Tari Lenso",
+      "musicalInstrument": "Tifa, Totobuang, Ukulele",
+      "traditionalFood": "Papeda Kuah Kuning, Ikan Kuah Pala",
+      "localWisdom": "Tradisi Pela Gandong (ikatan persaudaraan suci antardesa) dan Sasi (aturan melarang panen laut sebelum waktunya).",
+      "didYouKnow": "Melalui tradisi Sasi, masyarakat Maluku menjaga ikan dan teripang agar tumbuh besar dulu sebelum dipanen sehingga laut tetap lestari!"
+    }
+  },
+  {
+    "id": "papua-barat-daya",
+    "name": "Papua Barat Daya",
+    "capital": "Sorong",
+    "regionId": "papua",
+    "mapPinPosition": [
+      4.514,
+      0.15,
+      -0.576
+    ],
+    "litePinPosition": [
+      765.2,
+      184
+    ],
+    "showcase3D": {
+      "modelType": "rumah-baileo",
+      "accentColor": "#5C8299",
+      "roofColor": "#755838",
+      "modelUrl": "/assets/3d/provinces/rumah-kaki-seribu.glb",
+      "defaultScale": 1.05,
+      "ambientAudioUrl": "/assets/audio/instruments/tifa-papua.mp3",
+      "hotspots": [
+        {
+          "id": "banyak-tiang-panggung",
+          "position": [
+            -0.45,
+            0.35,
+            0.45
+          ],
+          "litePosition": [
+            36,
+            74
+          ],
+          "title": "Puluhan Tiang Penyangga",
+          "fact": "Disebut Rumah Kaki Seribu (Mod Aki Aksa) karena ditopang sangat banyak tiang kayu kecil."
+        },
+        {
+          "id": "atap-kulit-kayu",
+          "position": [
+            0,
+            1.4,
+            0
+          ],
+          "litePosition": [
+            50,
+            26
+          ],
+          "title": "Atap Daun Sagu & Kulit Kayu",
+          "fact": "Melindungi seluruh keluarga dari hujan tropis dan hembusan angin laut."
+        },
+        {
+          "id": "lantai-belah-nibung",
+          "position": [
+            0,
+            0.65,
+            0.52
+          ],
+          "litePosition": [
+            50,
+            60
+          ],
+          "title": "Lantai Kayu Nibung",
+          "fact": "Dibuat tinggi untuk mencegah hawa lembap dan binatang melata."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Provinsi termuda ke-38 di Indonesia yang menjadi gerbang menuju surga bawah laut Raja Ampat di ujung barat Pulau Papua.",
+      "traditionalHouse": "Mod Aki Aksa (Rumah Kaki Seribu)",
+      "traditionalClothing": "Kain Timur & Rumbai Daun Sagu",
+      "regionalLanguage": "Bahasa Moi, Maybrat, Raja Ampat",
+      "traditionalDance": "Tari Wor, Tari Gale-gale",
+      "musicalInstrument": "Tifa, Triton",
+      "traditionalFood": "Ikan Bakar Manokwari, Sagu Lempeng",
+      "localWisdom": "Tradisi Sasi Laut di Raja Ampat untuk melindungi terumbu karang dan ikan karang agar tetap lestari.",
+      "didYouKnow": "Kepulauan Raja Ampat di Papua Barat Daya menyimpan lebih dari separuh jenis terumbu karang yang ada di seluruh dunia!"
+    }
+  },
+  {
+    "id": "papua-barat",
+    "name": "Papua Barat",
+    "capital": "Manokwari",
+    "regionId": "papua",
+    "mapPinPosition": [
+      5.467,
+      0.15,
+      -0.583
+    ],
+    "litePinPosition": [
+      821.2,
+      183.6
+    ],
+    "showcase3D": {
+      "modelType": "rumah-baileo",
+      "accentColor": "#7A9A7E",
+      "roofColor": "#634634",
+      "modelUrl": "/assets/3d/provinces/mod-aki-aksa.glb",
+      "defaultScale": 1.08,
+      "ambientAudioUrl": "/assets/audio/instruments/tifa-papua.mp3",
+      "hotspots": [
+        {
+          "id": "tiang-ratusan",
+          "position": [
+            0.45,
+            0.35,
+            0.45
+          ],
+          "litePosition": [
+            64,
+            74
+          ],
+          "title": "Tiang Kayu Rapat",
+          "fact": "Tiang-tiang kayu berdiri rapat di kolong rumah sehingga sangat kokoh berdiri di lereng pegunungan Arfak."
+        },
+        {
+          "id": "dinding-kulit-kayu",
+          "position": [
+            0,
+            0.85,
+            0.45
+          ],
+          "litePosition": [
+            50,
+            50
+          ],
+          "title": "Dinding Kulit Kayu",
+          "fact": "Diikat kuat memakai tali rotan hutan tanpa menggunakan paku besi."
+        },
+        {
+          "id": "atap-jerami-arfak",
+          "position": [
+            0,
+            1.45,
+            0
+          ],
+          "litePosition": [
+            50,
+            24
+          ],
+          "title": "Atap Rumput & Rumbia",
+          "fact": "Menjaga kehangatan penghuni yang tinggal di kawasan sejuk Pegunungan Arfak."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Wilayah kepala burung Pulau Papua yang memiliki Teluk Cenderawasih, Pegunungan Arfak, serta keanekaragaman burung surga Cenderawasih.",
+      "traditionalHouse": "Mod Aki Aksa (Rumah Kaki Seribu)",
+      "traditionalClothing": "Ewer & Kain Timur",
+      "regionalLanguage": "Bahasa Arfak, Biak, Kaimana",
+      "traditionalDance": "Tari Tumbuk Tanah (Dansa Tumbu Tana)",
+      "musicalInstrument": "Tifa, Guoto",
+      "traditionalFood": "Ikan Bakar Manokwari, Papeda",
+      "localWisdom": "Menjaga hutan Pegunungan Arfak sebagai rumah alami kupu-kupu sayap burung dan burung namdur.",
+      "didYouKnow": "Di Teluk Triton Kaimana, kita bisa melihat lukisan tangan prasejarah di dinding tebing karang pinggir laut!"
+    }
+  },
+  {
+    "id": "papua-tengah",
+    "name": "Papua Tengah",
+    "capital": "Nabire",
+    "regionId": "papua",
+    "mapPinPosition": [
+      5.957,
+      0.15,
+      0.306
+    ],
+    "litePinPosition": [
+      850,
+      239.1
+    ],
+    "showcase3D": {
+      "modelType": "rumah-honai",
+      "accentColor": "#C86446",
+      "roofColor": "#826444",
+      "modelUrl": "/assets/3d/provinces/karapao.glb",
+      "defaultScale": 1.1,
+      "ambientAudioUrl": "/assets/audio/instruments/pikon.mp3",
+      "hotspots": [
+        {
+          "id": "atap-karapao",
+          "position": [
+            0,
+            1.45,
+            0
+          ],
+          "litePosition": [
+            50,
+            24
+          ],
+          "title": "Atap Rumbia & Alang",
+          "fact": "Dibangun dari bahan alami sekitar lembah dan pesisir Nabire."
+        },
+        {
+          "id": "dinding-bundar-papteng",
+          "position": [
+            0,
+            0.65,
+            0.55
+          ],
+          "litePosition": [
+            50,
+            60
+          ],
+          "title": "Dinding Papan Rapat",
+          "fact": "Melindungi keluarga dari udara dingin pegunungan Puncak Jaya."
+        },
+        {
+          "id": "pintu-kecil-papteng",
+          "position": [
+            0,
+            0.45,
+            0.6
+          ],
+          "litePosition": [
+            50,
+            72
+          ],
+          "title": "Pintu Mungil Hangat",
+          "fact": "Menahan angin dingin sekaligus menjaga kehangatan perapian di dalam rumah."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Memiliki puncak tertinggi di Indonesia yaitu Puncak Jaya (Carstensz Pyramid) yang bersalju abadi serta Taman Nasional Teluk Cenderawasih.",
+      "traditionalHouse": "Karapao & Rumah Emai",
+      "traditionalClothing": "Koteka & Rok Rumbai / Noken",
+      "regionalLanguage": "Bahasa Mee, Moni, Amungme, Kamoro",
+      "traditionalDance": "Tari Seka, Tari Yospan",
+      "musicalInstrument": "Pikon, Tifa",
+      "traditionalFood": "Ubi Bakar Batu, Sagu Sep",
+      "localWisdom": "Seni ukir kayu Suku Kamoro dan anyaman tas Noken dari kulit kayu pohon.",
+      "didYouKnow": "Puncak Jaya di Papua Tengah tingginya 4.884 meter di atas permukaan laut dan menjadi satu-satunya gunung bersalju di daerah khatulistiwa Indonesia!"
+    }
+  },
+  {
+    "id": "papua",
+    "name": "Papua",
+    "capital": "Jayapura",
+    "regionId": "papua",
+    "mapPinPosition": [
+      7.734,
+      0.15,
+      0.014
+    ],
+    "litePinPosition": [
+      954.4,
+      220.9
+    ],
+    "showcase3D": {
+      "modelType": "rumah-baileo",
+      "accentColor": "#E3B23C",
+      "roofColor": "#755838",
+      "modelUrl": "/assets/3d/provinces/kariwari.glb",
+      "defaultScale": 1.12,
+      "ambientAudioUrl": "/assets/audio/instruments/tifa-sentani.mp3",
+      "hotspots": [
+        {
+          "id": "atap-limas-kariwari",
+          "position": [
+            0,
+            1.55,
+            0
+          ],
+          "litePosition": [
+            50,
+            20
+          ],
+          "title": "Atap Kerucut Segi Delapan",
+          "fact": "Rumah Kariwari Suku Tobati-Enggros di Danau Sentani berfungsi sebagai tempat belajar bagi pemuda."
+        },
+        {
+          "id": "tiang-kayu-soang",
+          "position": [
+            -0.45,
+            0.45,
+            0.45
+          ],
+          "litePosition": [
+            36,
+            70
+          ],
+          "title": "Tiang Kayu Besi Soang",
+          "fact": "Berdiri di tepi Teluk Youtefa dan Danau Sentani yang tenang."
+        },
+        {
+          "id": "lukisan-kulit-kayu",
+          "position": [
+            0,
+            0.85,
+            0.5
+          ],
+          "litePosition": [
+            50,
+            50
+          ],
+          "title": "Lukisan Kulit Kayu Khombow",
+          "fact": "Dinding berhias lukisan motif ikan, biawak, dan pusaran air Danau Sentani."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Wilayah pesisir utara yang memukau dengan Danau Sentani, Festival Bahari, dan lukisan kulit kayu yang artistik.",
+      "traditionalHouse": "Rumah Kariwari",
+      "traditionalClothing": "Kain Rumbai & Mahkota Cenderawasih",
+      "regionalLanguage": "Bahasa Sentani, Biak, Yapen",
+      "traditionalDance": "Tari Yospan, Tari Musyoh",
+      "musicalInstrument": "Tifa Sentani, Krombi",
+      "traditionalFood": "Papeda Kuah Kuning, Ikan Kuah Asam",
+      "localWisdom": "Tradisi Isosolo di Danau Sentani: menari bersama di atas perahu kayu yang dirangkai sejajar.",
+      "didYouKnow": "Tas anyaman tradisional Papua bernama Noken digunakan di kepala untuk membawa barang dan telah diakui oleh UNESCO!"
+    }
+  },
+  {
+    "id": "papua-pegunungan",
+    "name": "Papua Pegunungan",
+    "capital": "Wamena",
+    "regionId": "papua",
+    "mapPinPosition": [
+      7.132,
+      0.15,
+      0.562
+    ],
+    "litePinPosition": [
+      919,
+      255.1
+    ],
+    "showcase3D": {
+      "modelType": "rumah-honai",
+      "accentColor": "#E3B23C",
+      "roofColor": "#826444",
+      "modelUrl": "/assets/3d/provinces/honai.glb",
+      "defaultScale": 1.15,
+      "ambientAudioUrl": "/assets/audio/instruments/pikon.mp3",
+      "hotspots": [
+        {
+          "id": "atap-honai",
+          "position": [
+            0,
+            1.48,
+            0
+          ],
+          "litePosition": [
+            50,
+            24
+          ],
+          "title": "Atap Kubah Jerami",
+          "fact": "Susunan rumput alang-alang tebal yang menahan udara dingin Lembah Baliem di malam hari."
+        },
+        {
+          "id": "dinding-papan-honai",
+          "position": [
+            0,
+            0.68,
+            0.56
+          ],
+          "litePosition": [
+            50,
+            58
+          ],
+          "title": "Dinding Tanpa Jendela",
+          "fact": "Dibuat rapat dari papan kayu tanpa jendela agar panas perapian di tengah ruangan tidak keluar."
+        },
+        {
+          "id": "pintu-rendah-honai",
+          "position": [
+            0,
+            0.42,
+            0.62
+          ],
+          "litePosition": [
+            50,
+            74
+          ],
+          "title": "Pintu Kecil Rendah",
+          "fact": "Ukuran pintu dibuat kecil agar penghuni menunduk saat masuk dan menjaga suhu tetap hangat."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Provinsi di dataran tinggi Lembah Baliem yang dikelilingi pegunungan hijau sejuk, terkenal dengan tradisi Bakar Batu dan budidaya ubi jalar (hipere).",
+      "traditionalHouse": "Rumah Honai (Pilamo)",
+      "traditionalClothing": "Noken, Yokal & Rumbai Rumput",
+      "regionalLanguage": "Bahasa Dani (Hubula), Lani, Yali",
+      "traditionalDance": "Tari Selamat Datang Lembah Baliem",
+      "musicalInstrument": "Pikon (Alat Tiup Bambu)",
+      "traditionalFood": "Ubi Bakar Batu (Hipere), Sayur Lilin",
+      "localWisdom": "Tradisi Bakar Batu (Barapen): memasak ubi dan sayuran bersama di atas batu panas sebagai wujud syukur dan perdamaian.",
+      "didYouKnow": "Pikon dimainkan dengan menarik tali kecil di dekat rongga mulut sambil meniup pelan, menghasilkan suara merdu bagai kicau burung!"
+    }
+  },
+  {
+    "id": "papua-selatan",
+    "name": "Papua Selatan",
+    "capital": "Merauke",
+    "regionId": "papua",
+    "mapPinPosition": [
+      7.626,
+      0.15,
+      2.13
+    ],
+    "litePinPosition": [
+      948,
+      353.1
+    ],
+    "showcase3D": {
+      "modelType": "rumah-betang",
+      "accentColor": "#C86446",
+      "roofColor": "#5E4332",
+      "modelUrl": "/assets/3d/provinces/jew-asmat.glb",
+      "defaultScale": 1.12,
+      "ambientAudioUrl": "/assets/audio/instruments/tifa-asmat.mp3",
+      "hotspots": [
+        {
+          "id": "rumah-bujang-jew",
+          "position": [
+            0,
+            0.85,
+            0.45
+          ],
+          "litePosition": [
+            50,
+            50
+          ],
+          "title": "Rumah Bujang Jew",
+          "fact": "Rumah panjang tempat pengrajin Asmat mengukir patung kayu, perahu, dan perisai."
+        },
+        {
+          "id": "atap-sagu-asmat",
+          "position": [
+            0,
+            1.4,
+            0
+          ],
+          "litePosition": [
+            50,
+            26
+          ],
+          "title": "Atap Anyaman Sagu",
+          "fact": "Dibangun dari pelepah dan daun pohon sagu yang tumbuh melimpah di rawa Asmat."
+        },
+        {
+          "id": "tiang-rawa",
+          "position": [
+            -0.55,
+            0.35,
+            0.45
+          ],
+          "litePosition": [
+            34,
+            74
+          ],
+          "title": "Tiang Rawa Pasang Surut",
+          "fact": "Rumah didirikan tinggi di atas lumpur sungai agar tetap aman saat air pasang."
+        }
+      ]
+    },
+    "content": {
+      "overview": "Wilayah paling timur Indonesia (Merauke, Asmat, Mappi, Boven Digoel) yang terkenal dengan seni ukir kayu Asmat kelas dunia dan Taman Nasional Wasur.",
+      "traditionalHouse": "Rumah Jew (Rumah Bujang Asmat)",
+      "traditionalClothing": "Busana Rumbai Sagu & Hiasan Bulu Kasuari",
+      "regionalLanguage": "Bahasa Marind, Asmat, Muyu",
+      "traditionalDance": "Tari Tobe, Tari Gatzi",
+      "musicalInstrument": "Tifa Asmat, Terompet Bambu",
+      "traditionalFood": "Sagu Sep (Kue Sagu Bakar), Dendeng Rusa",
+      "localWisdom": "Keahlian mengukir Suku Asmat yang selalu dimulai dengan rasa hormat kepada alam dan nenek moyang.",
+      "didYouKnow": "Di Taman Nasional Wasur Merauke terdapat rumah rayap raksasa (Musamus) yang tingginya bisa mencapai 5 meter menyerupai menara!"
+    }
+  }
+]

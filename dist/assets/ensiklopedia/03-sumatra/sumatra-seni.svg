@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <pattern id="kawung" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="8" r="5" fill="none" stroke="#4A3525" stroke-opacity="0.08" stroke-width="1.2"/>
+      <circle cx="16" cy="24" r="5" fill="none" stroke="#4A3525" stroke-opacity="0.08" stroke-width="1.2"/>
+      <circle cx="8" cy="16" r="5" fill="none" stroke="#4A3525" stroke-opacity="0.08" stroke-width="1.2"/>
+      <circle cx="24" cy="16" r="5" fill="none" stroke="#4A3525" stroke-opacity="0.08" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+
+  <!-- Cotton paper background -->
+  <rect width="600" height="800" fill="#F6EFE2"/>
+  <rect x="18" y="18" width="564" height="764" rx="14" fill="url(#kawung)" stroke="#4A3525" stroke-opacity="0.28" stroke-width="2.5"/>
+  <rect x="28" y="28" width="544" height="744" rx="10" fill="#F6EFE2" fill-opacity="0.88" stroke="#C86446" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <!-- Header ribbon -->
+  <rect x="48" y="48" width="504" height="36" rx="8" fill="#C86446" fill-opacity="0.16"/>
+  <text x="64" y="71" font-family="Nunito, Arial, sans-serif" font-size="14" font-weight="700" fill="#4A3525" letter-spacing="0.6">WILAYAH SUMATRA (10 PROVINSI)</text>
+  <text x="536" y="71" text-anchor="end" font-family="Nunito, Arial, sans-serif" font-size="14" font-weight="700" fill="#C86446">Hal. 6</text>
+
+  <!-- Page Title -->
+  <text x="300" y="132" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="27" font-weight="700" fill="#4A3525">Alunan Saluang &amp; Tari Saman</text>
+  <line x1="160" y1="148" x2="440" y2="148" stroke="#E3B23C" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Handcrafted vector illustration -->
+  
+        <g transform="translate(300, 360)">
+          <ellipse cx="0" cy="45" rx="140" ry="26" fill="#C86446" opacity="0.22"/>
+          <rect x="-105" y="-5" width="210" height="42" rx="10" fill="#4A3525"/>
+          <rect x="-88" y="-22" width="24" height="22" rx="4" fill="#E3B23C"/>
+          <rect x="-54" y="-26" width="24" height="26" rx="4" fill="#E3B23C"/>
+          <rect x="-20" y="-30" width="24" height="30" rx="4" fill="#E3B23C"/>
+          <rect x="14" y="-26" width="24" height="26" rx="4" fill="#E3B23C"/>
+          <rect x="48" y="-22" width="24" height="22" rx="4" fill="#E3B23C"/>
+          <circle cx="-115" cy="-45" r="10" fill="#C86446"/>
+          <line x1="-107" y1="-45" x2="-40" y2="-15" stroke="#4A3525" stroke-width="4" stroke-linecap="round"/>
+          <path d="M90,-75 Q110,-95 120,-65" fill="none" stroke="#C86446" stroke-width="4" stroke-linecap="round"/>
+        </g>
+
+  <!-- Story text block -->
+  <g font-family="Nunito, Arial, sans-serif" font-size="17" fill="#4A3525">
+    <text x="56" y="505">Sumatra kaya seni gerak dan musik: Tari Saman</text>
+    <text x="56" y="531">dari Aceh terkenal sangat kompak, kain tenun</text>
+    <text x="56" y="557">Ulos dan Songket berkilau indah, serta seruling</text>
+    <text x="56" y="583">bambu Saluang mengalun lembut.</text>
+  </g>
+
+  <!-- Golden Highlight Box -->
+  <rect x="48" y="625" width="504" height="106" rx="12" fill="#E3B23C" fill-opacity="0.22" stroke="#E3B23C" stroke-width="2"/>
+  <text x="68" y="652" font-family="Nunito, Arial, sans-serif" font-size="14" font-weight="800" fill="#4A3525">CATATAN SEMAR:</text>
+  <g font-family="Nunito, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#4A3525">
+    <text x="68" y="677">Coba cicipi kelezatan Rendang, Pempek, dan</text>
+    <text x="68" y="699">Mie Aceh saat menjelajahi 10 provinsi</text>
+    <text x="68" y="721">Sumatra!</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="300" y="758" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-size="12" fill="#765B45">Ensiklopedia Interaktif Simfoni Nusantara • IPAS Kelas IV SD</text>
+</svg>

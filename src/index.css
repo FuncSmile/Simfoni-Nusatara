@@ -1,0 +1,196 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #F6EFE2;
+  --color-cream-dark: #EAE0CE;
+  --color-terracotta: #C86446;
+  --color-terracotta-dark: #A94D32;
+  --color-golden: #E3B23C;
+  --color-golden-soft: #F7E8B5;
+  --color-sage: #7A9A7E;
+  --color-sage-soft: #DCE8DD;
+  --color-muted-blue: #5C8299;
+  --color-muted-blue-soft: #DCE8EE;
+  --color-brown: #4A3525;
+  --color-brown-light: #765B45;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-brown);
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Tactile cotton-paper & subtle wood-workbench grain */
+.paper-surface {
+  background-color: #F6EFE2;
+  background-image:
+    radial-gradient(rgba(74, 53, 37, 0.035) 1px, transparent 0),
+    radial-gradient(rgba(200, 100, 70, 0.025) 1px, transparent 0);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+.wood-frame {
+  background: linear-gradient(180deg, #5A412E 0%, #4A3525 100%);
+  border: 2px solid #3A291C;
+  box-shadow: 0 6px 0 #332317, 0 12px 24px rgba(74, 53, 37, 0.18);
+}
+
+.tactile-card {
+  background-color: #F6EFE2;
+  border: 2px solid rgba(74, 53, 37, 0.22);
+  box-shadow: 0 4px 0 rgba(74, 53, 37, 0.12);
+}
+
+.tactile-btn {
+  transition: transform 120ms ease, box-shadow 120ms ease;
+  box-shadow: 0 3px 0 rgba(74, 53, 37, 0.25);
+}
+
+.tactile-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 rgba(74, 53, 37, 0.25);
+}
+
+/* Custom warm scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EAE0CE;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #B99F84;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9B7F63;
+}
+
+/* Print stylesheet for Proyek Mini A4 School Worksheet */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #2B1E14 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-sheet {
+    border: 2px solid #4A3525 !important;
+    box-shadow: none !important;
+    background: #FFFFFF !important;
+    padding: 16px !important;
+  }
+}
+
+/* =========================================================
+   3D Handcrafted Encyclopedia Book UI (Province Detail)
+   ========================================================= */
+.book-3d-stage {
+  perspective: 1800px;
+}
+
+.book-hardcover {
+  background: linear-gradient(145deg, #62452F 0%, #4A3525 55%, #3B281A 100%);
+  border: 3px solid #332114;
+  border-radius: 18px;
+  box-shadow:
+    0 16px 32px rgba(74, 53, 37, 0.28),
+    0 6px 0 #2F1F13,
+    inset 0 1px 0 rgba(227, 178, 60, 0.28);
+  position: relative;
+}
+
+.book-paper-stack-left {
+  background: repeating-linear-gradient(
+    90deg,
+    #DED0B8 0px,
+    #DED0B8 2px,
+    #F6EFE2 2px,
+    #F6EFE2 4px
+  );
+  border-radius: 10px 0 0 10px;
+}
+
+.book-paper-stack-right {
+  background: repeating-linear-gradient(
+    90deg,
+    #F6EFE2 0px,
+    #F6EFE2 2px,
+    #DED0B8 2px,
+    #DED0B8 4px
+  );
+  border-radius: 0 10px 10px 0;
+}
+
+.book-page-left {
+  background-color: #F6EFE2;
+  background-image:
+    linear-gradient(90deg, rgba(74, 53, 37, 0.04) 0%, rgba(246, 239, 226, 0) 14%, rgba(246, 239, 226, 0) 84%, rgba(74, 53, 37, 0.14) 100%),
+    radial-gradient(rgba(74, 53, 37, 0.03) 1px, transparent 0);
+  background-size: 100% 100%, 18px 18px;
+}
+
+.book-page-right {
+  background-color: #F6EFE2;
+  background-image:
+    linear-gradient(90deg, rgba(74, 53, 37, 0.15) 0%, rgba(246, 239, 226, 0) 16%, rgba(246, 239, 226, 0) 88%, rgba(74, 53, 37, 0.05) 100%),
+    radial-gradient(rgba(74, 53, 37, 0.03) 1px, transparent 0);
+  background-size: 100% 100%, 18px 18px;
+}
+
+.book-spine-gutter {
+  background: linear-gradient(
+    90deg,
+    rgba(74, 53, 37, 0.05) 0%,
+    rgba(74, 53, 37, 0.28) 48%,
+    rgba(40, 26, 16, 0.38) 50%,
+    rgba(74, 53, 37, 0.22) 54%,
+    rgba(74, 53, 37, 0.04) 100%
+  );
+}
+
+.book-page-curl {
+  background: linear-gradient(135deg, transparent 48%, rgba(74, 53, 37, 0.18) 50%, #EAE0CE 54%, #FFFFFF 100%);
+  border-top-left-radius: 6px;
+  box-shadow: -2px -2px 5px rgba(74, 53, 37, 0.15);
+}
+
+.book-desk-stage {
+  background-color: #EFE4D1;
+  background-image:
+    radial-gradient(ellipse at 50% 42%, rgba(255, 249, 236, 0.85) 0%, rgba(234, 224, 206, 0.45) 55%, rgba(74, 53, 37, 0.12) 100%),
+    radial-gradient(rgba(74, 53, 37, 0.04) 1px, transparent 0);
+  background-size: 100% 100%, 22px 22px;
+}

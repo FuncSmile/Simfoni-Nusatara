@@ -1,0 +1,274 @@
+{
+  "observeChallenges": [
+    {
+      "id": "obs-sumbar",
+      "provinceId": "sumatera-barat",
+      "prompt": "Ayo temukan bagian Atap Gonjong pada Rumah Gadang yang melengkung runcing seperti tanduk kerbau!",
+      "hint": "Coba perhatikan bagian paling atas dari atap rumah adat Sumatera Barat.",
+      "targetHotspotId": "atap-gonjong",
+      "praise": "Tepat sekali! Atap Gonjong melambangkan kemenangan dan rasa syukur masyarakat Minangkabau."
+    },
+    {
+      "id": "obs-diy",
+      "provinceId": "di-yogyakarta",
+      "prompt": "Bisakah kamu menemukan Soko Guru, yaitu empat tiang kayu utama penyangga atap Rumah Joglo?",
+      "hint": "Arahkan pengamatanmu ke bagian tiang penyangga di tengah ruang pendopo.",
+      "targetHotspotId": "soko-guru",
+      "praise": "Hebat! Empat Soko Guru melambangkan empat penjuru mata angin yang menopang kehidupan secara seimbang."
+    },
+    {
+      "id": "obs-sulsel",
+      "provinceId": "sulawesi-selatan",
+      "prompt": "Cari ukiran tanduk kerbau pada tiang depan Rumah Tongkonan di Tana Toraja!",
+      "hint": "Lihat ke bagian depan tiang penyangga atap yang menghadap ke luar.",
+      "targetHotspotId": "tanduk-tongkonan",
+      "praise": "Benar! Deretan tanduk kerbau menjadi penanda kehormatan keluarga dan persaudaraan masyarakat Toraja."
+    },
+    {
+      "id": "obs-bali",
+      "provinceId": "bali",
+      "prompt": "Ketuk gerbang batu bata terbelah simetris yang disebut Candi Bentar!",
+      "hint": "Perhatikan dua menara batu bata yang berdiri berhadapan di pintu masuk.",
+      "targetHotspotId": "candi-bentar",
+      "praise": "Bagus sekali! Candi Bentar melambangkan keseimbangan alam dan menyambut tamu dengan tangan terbuka."
+    },
+    {
+      "id": "obs-papua-peg",
+      "provinceId": "papua-pegunungan",
+      "prompt": "Temukan atap jerami berbentuk kubah bundar pada Rumah Honai yang mampu menahan udara dingin pegunungan!",
+      "hint": "Lihat bagian atas rumah bundar yang terbuat dari susunan rumput dan jerami tebal.",
+      "targetHotspotId": "atap-honai",
+      "praise": "Cerdas! Atap kubah jerami Honai memerangkap kehangatan perapian di tengah dinginnya Lembah Baliem."
+    },
+    {
+      "id": "obs-kalbar",
+      "provinceId": "kalimantan-barat",
+      "prompt": "Amati Rumah Betang dan temukan tangga kayu berukir yang disebut Hejot!",
+      "hint": "Tangga ini terletak di bagian depan untuk naik ke lantai panggung yang tinggi.",
+      "targetHotspotId": "tangga-hejot",
+      "praise": "Luar biasa! Rumah Betang dibangun tinggi untuk melindungi seluruh keluarga besar dari banjir dan binatang buas."
+    }
+  ],
+  "comparePairs": [
+    {
+      "id": "cmp-gadang-joglo",
+      "title": "Rumah Gadang (Sumatra) vs Rumah Joglo (Jawa)",
+      "leftProvinceId": "sumatera-barat",
+      "rightProvinceId": "di-yogyakarta",
+      "similarities": [
+        "Keduanya dibangun menggunakan konstruksi kayu berkualitas dan pasak tanpa paku besi sehingga lentur terhadap gempa.",
+        "Sama-sama memiliki ruang besar di bagian dalam untuk musyawarah keluarga dan upacara adat."
+      ],
+      "differences": [
+        {
+          "aspect": "Bentuk Atap",
+          "left": "Atap Gonjong melengkung runcing ke atas seperti tanduk kerbau.",
+          "right": "Atap Tajug/Limasan bertingkat mengerucut tenang di tengah."
+        },
+        {
+          "aspect": "Struktur Lantai",
+          "left": "Rumah panggung dengan kolong tinggi dari permukaan tanah.",
+          "right": "Berdiri di atas permukaan tanah dengan lantai beralas batu umpak."
+        },
+        {
+          "aspect": "Alat Musik Khas",
+          "left": "Saluang (seruling bambu) dan Talempong.",
+          "right": "Seperangkat Gamelan Jawa (Saron, Bonang, Gong)."
+        }
+      ]
+    },
+    {
+      "id": "cmp-tongkonan-honai",
+      "title": "Rumah Tongkonan (Sulawesi) vs Rumah Honai (Papua)",
+      "leftProvinceId": "sulawesi-selatan",
+      "rightProvinceId": "papua-pegunungan",
+      "similarities": [
+        "Keduanya menggunakan bahan alami dari hutan sekitar seperti kayu, bambu, dan atap alami.",
+        "Menjadi pusat berkumpul dan menjaga kehangatan ikatan keluarga besar."
+      ],
+      "differences": [
+        {
+          "aspect": "Bentuk Denah",
+          "left": "Persegi panjang memanjang dengan atap menyerupai perahu.",
+          "right": "Melingkar (bundar) seperti jamur dengan atap kubah jerami."
+        },
+        {
+          "aspect": "Adaptasi Alam",
+          "left": "Panggung tinggi dengan ventilasi lebar untuk hawa tropis lembap.",
+          "right": "Tanpa jendela dengan dinding kayu rapat untuk menahan suhu dingin pegunungan."
+        },
+        {
+          "aspect": "Makanan Pokok Tradisional",
+          "left": "Nasi, Pa'piong, dan Kapurung.",
+          "right": "Ubi jalar (Hipere) yang dimasak lewat tradisi Bakar Batu."
+        }
+      ]
+    },
+    {
+      "id": "cmp-betang-baileo",
+      "title": "Rumah Betang (Kalimantan) vs Rumah Baileo (Maluku)",
+      "leftProvinceId": "kalimantan-barat",
+      "rightProvinceId": "maluku",
+      "similarities": [
+        "Keduanya berbentuk rumah panggung dari kayu ulin atau kayu keras lokal.",
+        "Berfungsi sebagai wadah musyawarah masyarakat adat dan simbol persatuan warga."
+      ],
+      "differences": [
+        {
+          "aspect": "Dinding Bangunan",
+          "left": "Memiliki dinding kayu tertutup dengan bilik keluarga yang memanjang.",
+          "right": "Terbuka tanpa dinding penuh agar seluruh warga merasa diterima dalam musyawarah."
+        },
+        {
+          "aspect": "Kearifan Lokal",
+          "left": "Gotong royong ratusan warga hidup rukun di bawah satu atap.",
+          "right": "Tradisi Pela Gandong yang mengikat persaudaraan antardesa."
+        },
+        {
+          "aspect": "Alat Musik",
+          "left": "Sape (alat musik petik berdawai).",
+          "right": "Tifa (gendang) dan Totobuang (gong kecil)."
+        }
+      ]
+    },
+    {
+      "id": "cmp-bali-ntt",
+      "title": "Gapura Bali vs Rumah Mbaru Niang (NTT)",
+      "leftProvinceId": "bali",
+      "rightProvinceId": "nusa-tenggara-timur",
+      "similarities": [
+        "Berada di gugusan kepulauan selatan-tengah Indonesia dengan tradisi tenun yang indah.",
+        "Menghormati keseimbangan antara manusia, alam, dan Sang Pencipta."
+      ],
+      "differences": [
+        {
+          "aspect": "Ikon Arsitektur",
+          "left": "Candi Bentar berhias bata merah terakota dan ukiran batu padas.",
+          "right": "Mbaru Niang berbentuk kerucut tinggi beratap ijuk 5 tingkat."
+        },
+        {
+          "aspect": "Alat Musik",
+          "left": "Gamelan Gong Kebyar & Rindik bambu.",
+          "right": "Sasando yang terbuat dari bambu dan daun lontar."
+        }
+      ]
+    }
+  ],
+  "quizMCQ": [
+    {
+      "id": "q-1",
+      "question": "Rumah adat yang memiliki atap melengkung runcing seperti tanduk kerbau dan dirangkai memakai pasak kayu tanpa paku besi berasal dari provinsi...",
+      "provinceId": "sumatera-barat",
+      "options": ["Sumatera Utara", "Sumatera Barat", "Aceh", "Jambi"],
+      "correctIndex": 1,
+      "explanation": "Rumah Gadang berasal dari Sumatera Barat. Sambungan pasak kayunya membuatnya lentur dan tahan guncangan gempa!"
+    },
+    {
+      "id": "q-2",
+      "question": "Alat musik petik dari Nusa Tenggara Timur yang wadah suaranya terbuat dari anyaman daun lontar disebut...",
+      "provinceId": "nusa-tenggara-timur",
+      "options": ["Sape", "Kolintang", "Sasando", "Saluang"],
+      "correctIndex": 2,
+      "explanation": "Sasando berasal dari Pulau Rote, Nusa Tenggara Timur. Daun lontar yang melingkar menghasilkan suara merdu yang bergema."
+    },
+    {
+      "id": "q-3",
+      "question": "Tradisi gotong royong mengairi sawah secara adil dan harmonis di Bali yang diakui dunia disebut sistem...",
+      "provinceId": "bali",
+      "options": ["Subak", "Pela Gandong", "Sasi", "Mapalus"],
+      "correctIndex": 0,
+      "explanation": "Subak adalah organisasi pengairan tradisional masyarakat Bali berdasarkan filosofi Tri Hita Karana."
+    },
+    {
+      "id": "q-4",
+      "question": "Rumah adat berbentuk bundar tanpa jendela dengan atap jerami kubah untuk menahan hawa dingin pegunungan Papua adalah...",
+      "provinceId": "papua-pegunungan",
+      "options": ["Rumah Baileo", "Rumah Honai", "Rumah Lamin", "Rumah Limas"],
+      "correctIndex": 1,
+      "explanation": "Rumah Honai banyak ditemui di Papua Pegunungan, misalnya di Lembah Baliem, untuk menjaga suhu tubuh tetap hangat."
+    },
+    {
+      "id": "q-5",
+      "question": "Tari Saman yang gerakannya sangat kompak tanpa iringan alat musik berasal dari provinsi...",
+      "provinceId": "aceh",
+      "options": ["Aceh", "Bengkulu", "Riau", "Lampung"],
+      "correctIndex": 0,
+      "explanation": "Tari Saman berasal dari Suku Gayo di Aceh. Iringannya berasal dari nyanyian syair dan tepukan tangan serta dada penari."
+    },
+    {
+      "id": "q-6",
+      "question": "Suku Dayak di Kalimantan memiliki tradisi tinggal bersama puluhan keluarga di dalam satu rumah panggung panjang bernama...",
+      "provinceId": "kalimantan-barat",
+      "options": ["Rumah Joglo", "Rumah Tongkonan", "Rumah Betang", "Rumah Kebaya"],
+      "correctIndex": 2,
+      "explanation": "Rumah Betang (atau Rumah Lamin di Kaltim) menampung banyak keluarga untuk mempererat rasa kebersamaan dan keamanan."
+    },
+    {
+      "id": "q-7",
+      "question": "Makanan khas dari Provinsi Sumatera Selatan yang terbuat dari olahan ikan tenggiri dan sagu disajikan dengan kuah cuko adalah...",
+      "provinceId": "sumatera-selatan",
+      "options": ["Rendang", "Pempek", "Gudeg", "Coto Makassar"],
+      "correctIndex": 1,
+      "explanation": "Pempek adalah kuliner kebanggaan Palembang, Sumatera Selatan, yang nikmat disantap bersama kuah cuko asam manis pedas."
+    },
+    {
+      "id": "q-8",
+      "question": "Di Sulawesi Selatan terdapat perahu layar kayu legendaris buatan pengrajin Bulukumba yang sudah diakui UNESCO, yaitu...",
+      "provinceId": "sulawesi-selatan",
+      "options": ["Perahu Cadik", "Kapal Pinisi", "Jukung", "Kora-kora"],
+      "correctIndex": 1,
+      "explanation": "Kapal Pinisi adalah mahakarya pelaut Bugis-Makassar dari Sulawesi Selatan yang dirangkai tanpa paku besi."
+    }
+  ],
+  "quizMatch": [
+    {
+      "id": "m-1",
+      "label": "Rumah Gadang & Tari Piring",
+      "category": "Arsitektur & Tari",
+      "regionId": "sumatra",
+      "clue": "Atap runcing menyerupai tanduk kerbau dari Ranah Minang."
+    },
+    {
+      "id": "m-2",
+      "label": "Angklung & Batik Mega Mendung",
+      "category": "Musik & Wastra",
+      "regionId": "jawa",
+      "clue": "Alat musik bambu yang digoyangkan dari Tanah Sunda."
+    },
+    {
+      "id": "m-3",
+      "label": "Tari Kecak & Alat Musik Sasando",
+      "category": "Tari & Musik",
+      "regionId": "bali-nusra",
+      "clue": "Petikan dawai berresonator daun lontar di kepulauan selatan."
+    },
+    {
+      "id": "m-4",
+      "label": "Kecapi Sape & Rumah Betang",
+      "category": "Musik & Arsitektur",
+      "regionId": "kalimantan",
+      "clue": "Rumah panjang di tepian sungai hutan tropis."
+    },
+    {
+      "id": "m-5",
+      "label": "Rumah Tongkonan & Kolintang",
+      "category": "Arsitektur & Musik",
+      "regionId": "sulawesi",
+      "clue": "Atap melengkung seperti perahu dan alat musik pukul kayu."
+    },
+    {
+      "id": "m-6",
+      "label": "Rumah Baileo & Tradisi Pela Gandong",
+      "category": "Kearifan Lokal",
+      "regionId": "maluku",
+      "clue": "Balai musyawarah terbuka di kepulauan rempah."
+    },
+    {
+      "id": "m-7",
+      "label": "Rumah Honai & Papeda Ikan Kuah Kuning",
+      "category": "Arsitektur & Kuliner",
+      "regionId": "papua",
+      "clue": "Hunian hangat beratap jerami di bumi Cenderawasih."
+    }
+  ]
+}

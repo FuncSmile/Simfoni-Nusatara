@@ -1,0 +1,198 @@
+{
+  "version": "1.0.0",
+  "aspectRatio": "3/4",
+  "sections": [
+    {
+      "id": "pembuka",
+      "title": "Halaman Pembuka",
+      "pages": [
+        {
+          "pageNumber": 1,
+          "src": "/assets/ensiklopedia/01-pembuka/cover.svg",
+          "alt": "Sampul Ensiklopedia Simfoni Nusantara"
+        },
+        {
+          "pageNumber": 2,
+          "src": "/assets/ensiklopedia/01-pembuka/pengantar.svg",
+          "alt": "Kata Pengantar Semar"
+        }
+      ]
+    },
+    {
+      "id": "pengenalan-budaya",
+      "title": "Mengenal Budaya & Kearifan Lokal",
+      "pages": [
+        {
+          "pageNumber": 3,
+          "src": "/assets/ensiklopedia/02-pengenalan-budaya/apa-itu-budaya.svg",
+          "alt": "Peta 7 Wilayah Budaya Indonesia"
+        },
+        {
+          "pageNumber": 4,
+          "src": "/assets/ensiklopedia/02-pengenalan-budaya/kearifan-lokal.svg",
+          "alt": "Semangat Bhinneka Tunggal Ika"
+        }
+      ]
+    },
+    {
+      "id": "sumatra",
+      "title": "Wilayah Sumatra (10 Provinsi)",
+      "pages": [
+        {
+          "pageNumber": 5,
+          "src": "/assets/ensiklopedia/03-sumatra/sumatra-arsitektur.svg",
+          "alt": "Arsitektur Rumah Adat Sumatra"
+        },
+        {
+          "pageNumber": 6,
+          "src": "/assets/ensiklopedia/03-sumatra/sumatra-seni.svg",
+          "alt": "Seni Musik dan Tari Sumatra"
+        }
+      ]
+    },
+    {
+      "id": "jawa",
+      "title": "Wilayah Jawa (6 Provinsi)",
+      "pages": [
+        {
+          "pageNumber": 7,
+          "src": "/assets/ensiklopedia/04-jawa/jawa-joglo.svg",
+          "alt": "Rumah Joglo dan Kebaya Jawa"
+        },
+        {
+          "pageNumber": 8,
+          "src": "/assets/ensiklopedia/04-jawa/jawa-gamelan.svg",
+          "alt": "Gamelan dan Angklung Jawa"
+        }
+      ]
+    },
+    {
+      "id": "bali-nusra",
+      "title": "Bali & Nusa Tenggara (3 Provinsi)",
+      "pages": [
+        {
+          "pageNumber": 9,
+          "src": "/assets/ensiklopedia/05-bali-nusra/bali-nusra-gerbang.svg",
+          "alt": "Arsitektur Bali dan Nusa Tenggara"
+        },
+        {
+          "pageNumber": 10,
+          "src": "/assets/ensiklopedia/05-bali-nusra/bali-nusra-sasando.svg",
+          "alt": "Sasando dan Seni Bali Nusa Tenggara"
+        }
+      ]
+    },
+    {
+      "id": "kalimantan",
+      "title": "Wilayah Kalimantan (5 Provinsi)",
+      "pages": [
+        {
+          "pageNumber": 11,
+          "src": "/assets/ensiklopedia/06-kalimantan/kalimantan-betang.svg",
+          "alt": "Rumah Betang Kalimantan"
+        },
+        {
+          "pageNumber": 12,
+          "src": "/assets/ensiklopedia/06-kalimantan/kalimantan-sape.svg",
+          "alt": "Kecapi Sape Kalimantan"
+        }
+      ]
+    },
+    {
+      "id": "sulawesi",
+      "title": "Wilayah Sulawesi (6 Provinsi)",
+      "pages": [
+        {
+          "pageNumber": 13,
+          "src": "/assets/ensiklopedia/07-sulawesi/sulawesi-tongkonan.svg",
+          "alt": "Rumah Tongkonan Sulawesi"
+        },
+        {
+          "pageNumber": 14,
+          "src": "/assets/ensiklopedia/07-sulawesi/sulawesi-kolintang.svg",
+          "alt": "Kolintang dan Musik Sulawesi"
+        }
+      ]
+    },
+    {
+      "id": "maluku",
+      "title": "Wilayah Maluku (2 Provinsi)",
+      "pages": [
+        {
+          "pageNumber": 15,
+          "src": "/assets/ensiklopedia/08-maluku/maluku-baileo.svg",
+          "alt": "Rumah Baileo Maluku"
+        },
+        {
+          "pageNumber": 16,
+          "src": "/assets/ensiklopedia/08-maluku/maluku-pela-gandong.svg",
+          "alt": "Tifa dan Budaya Maluku"
+        }
+      ]
+    },
+    {
+      "id": "papua",
+      "title": "Wilayah Papua (6 Provinsi)",
+      "pages": [
+        {
+          "pageNumber": 17,
+          "src": "/assets/ensiklopedia/09-papua/papua-honai.svg",
+          "alt": "Arsitektur Rumah Adat Papua"
+        },
+        {
+          "pageNumber": 18,
+          "src": "/assets/ensiklopedia/09-papua/papua-tifa.svg",
+          "alt": "Tifa dan Kearifan Papua"
+        }
+      ]
+    },
+    {
+      "id": "pelestarian-budaya",
+      "title": "Pelestarian Budaya Nusantara",
+      "pages": [
+        {
+          "pageNumber": 19,
+          "src": "/assets/ensiklopedia/10-pelestarian-budaya/cara-melestarikan.svg",
+          "alt": "Pelestarian Budaya oleh Siswa"
+        },
+        {
+          "pageNumber": 20,
+          "src": "/assets/ensiklopedia/10-pelestarian-budaya/warisan-dunia.svg",
+          "alt": "Warisan Budaya Indonesia yang Diakui Dunia"
+        }
+      ]
+    },
+    {
+      "id": "aktivitas",
+      "title": "Panduan Aktivitas Belajar",
+      "pages": [
+        {
+          "pageNumber": 21,
+          "src": "/assets/ensiklopedia/11-aktivitas/panduan-tantangan.svg",
+          "alt": "Panduan Aktivitas Pembelajaran"
+        },
+        {
+          "pageNumber": 22,
+          "src": "/assets/ensiklopedia/11-aktivitas/tips-mengamati.svg",
+          "alt": "Tips Menjadi Peneliti Budaya Cilik"
+        }
+      ]
+    },
+    {
+      "id": "penutup-glosarium",
+      "title": "Glosarium & Daftar Pustaka",
+      "pages": [
+        {
+          "pageNumber": 23,
+          "src": "/assets/ensiklopedia/12-penutup-glosarium/glosarium.svg",
+          "alt": "Glosarium Istilah Budaya Nusantara"
+        },
+        {
+          "pageNumber": 24,
+          "src": "/assets/ensiklopedia/12-penutup-glosarium/daftar-pustaka.svg",
+          "alt": "Daftar Pustaka dan Penutup"
+        }
+      ]
+    }
+  ]
+}
